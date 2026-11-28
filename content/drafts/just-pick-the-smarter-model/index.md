@@ -6,11 +6,9 @@ date: '2026-12-01'
 tags: ["ai"]
 crossPostText:
   x: |-
-    Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models are already smart enough for any task you might want.” Choosing the smallest possible model for the task is sometimes seen as a core AI skill.
+    Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models are already smart enough for any task you might want.” I think this is nonsense. In almost all cases, you should just pick the smartest model you can afford.
   linkedin: |-
     Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models are already smart enough for any task you might want.” Choosing the smallest possible model for the task is sometimes seen as a core AI skill. I think all this is nonsense. In almost all cases, you should just pick the smartest model you can afford.
-
-    More expensive models are often cheaper. There are two ways you can solve a problem: you can painstakingly grind away at it over time, or you can just see the answer immediately.
 ---
 
 Every time a new model comes out, the same group of people say something like "I don't see the point, existing models[^1] are already smart enough for any task you might want." Choosing the smallest possible model for the task is sometimes seen as a core AI skill. I think all this is nonsense. In almost[^2] all cases, you should just pick the smartest model you can afford.
