@@ -9,6 +9,9 @@ crossPostText:
     Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models are already smart enough for any task you might want.” I think this is nonsense. In almost all cases, you should just pick the smartest model you can afford.
   linkedin: |-
     Every time a new model comes out, the same group of people say something like “I don’t see the point, existing models are already smart enough for any task you might want.” Choosing the smallest possible model for the task is sometimes seen as a core AI skill. I think all this is nonsense. In almost all cases, you should just pick the smartest model you can afford.
+crossPosts:
+  x: "https://x.com/i/status/2126815450910912964"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7532581143741726720/"
 ---
 
 Every time a new model comes out, the same group of people say something like "I don't see the point, existing models[^1] are already smart enough for any task you might want." Choosing the smallest possible model for the task is [sometimes](https://thepromptbench.com/cost-and-performance/when-to-use-a-smaller-model/) seen as a core AI skill. I think all this is nonsense. In almost[^2] all cases, you should just pick the smartest model you can afford.
