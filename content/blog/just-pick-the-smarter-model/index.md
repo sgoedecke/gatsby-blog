@@ -2,7 +2,7 @@
 title: Just pick the smarter model
 order: 277
 description: 
-date: '2026-12-01'
+date: '2026-11-29'
 tags: ["ai"]
 crossPostText:
   x: |-
