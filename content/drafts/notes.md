@@ -1,3 +1,13 @@
+Using AI requires a strong mind
+like the Palantir
+you're basically disagreeing with a person who's smarter than you all the time
+if you give in and start trusting them you're doomed
+disagreeability (at least to tools) is a good marker of someone who can use AI effectively
+i.e. the core skill is to say "Go, wise one, and figure out what I need" and then do _anything but_ say "great, go do all that" in response
+writing my blogs is like this. 80% of my blogs go out with some point that the AI _hated_ and kept begging me to weaken or rewrite or change. Code isn't this bad but there's ~50% of the time some bugbear issue that the AI really cares about but I don't, and I ruthlessly tell it to ignore that issue
+using AI to copyedit (https://x.com/s8mb/status/2126108683415203967?a=QcndXktgaMOsD5T1gM0&s=20) is like this - if you're strong enough to resist its suggestions that you don't like (and to maintain your own sense of 'what i like' that is meaningfully distinct from the agent) it can be very very helpful. I have made a lot of changes based on AI feedback that I thought were meaningful improvements, and there are many blog posts I just didn't publish because after going back and forth with AI I became convinced I was wrong. 
+
+---
 I read in your two "What kind of work I want" posts that you value diversity in a company. I don't believe you've written in detail about the benefits of a diverse culture beyond
 
 "A monoculture can be productive, but it’s brittle: an external shock can cause it to turn toxic very quickly."
