@@ -6,13 +6,11 @@ date: '2026-12-01'
 tags: ["ai"]
 crossPostText:
   x: |-
-    You have to be a bit disagreeable to use AI well.
-
-    Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will end up mastering you.
+    You have to be a bit disagreeable to use AI well. The core skill of using LLMs is to say "Go, wise one, and figure out what I need", and then to do anything but say "Good, go do all that" in response.
   linkedin: |-
     You have to be a bit disagreeable to use AI well.
 
-    Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will end up mastering you. The trick of using a palantir has nothing to do with intelligence. Saruman and Denethor were great minds, and both were broken by the palantir, seeing only what Sauron wanted them to see. Aragorn was able to use it successfully not because he was smart, but because of his willpower: his ability to resist trusting it.
+    Like the palantir from The Lord of the Rings, using AI requires strength of will. If you master it, it can be a powerful tool, but if you’re not careful it will end up mastering you.
 ---
 
 You have to be a bit disagreeable to use AI well. 
