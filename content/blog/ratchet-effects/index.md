@@ -29,6 +29,9 @@ crossPostText:
     How do engineers become higher-status or lower-status at large tech companies? In other words, what determines who gets promoted and who doesn’t, or who gets assigned the exciting difficult work and who gets put on keep-the-lights-on maintenance duty?
   linkedin: |-
     How do engineers become higher-status or lower-status at large tech companies? In other words, what determines who gets promoted and who doesn’t, or who gets assigned the exciting difficult work and who gets put on keep-the-lights-on maintenance duty?
+crossPosts:
+  x: "https://x.com/i/status/2128103773889335556"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7533869467009851392/"
 ---
 
 How do engineers become higher-status or lower-status at large tech companies? In other words, what determines who gets promoted and who doesn't, or who gets assigned the exciting difficult work and who gets put on keep-the-lights-on maintenance duty?
