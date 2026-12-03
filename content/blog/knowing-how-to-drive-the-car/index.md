@@ -29,6 +29,9 @@ crossPostText:
     There are lots of different ways to be a software engineer. Whichever way you choose, you have to know how tech companies work.
   linkedin: |-
     There are lots of different ways to be a software engineer. You can grind out code for twelve hours a day to make the world a better place. You can focus on glue work: process-based work that makes everyone around you more successful. You can join the conversation with your product manager and designer colleagues to influence what gets built, not just how it gets built. You can climb the ladder to staff engineer and above, or you can take it easy and focus on your hobbies. But whichever of these you choose, you have to know how tech companies work.
+crossPosts:
+  x: "https://x.com/i/status/2128528488193994992"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7534294181544931328/"
 ---
 
 There are lots of different ways to be a software engineer. You can grind out code for twelve hours a day to [make the world a better place](https://www.youtube.com/watch?v=B8C5sjjhsso). You can focus on [glue work](https://www.noidea.dog/glue): process-based work that makes everyone around you more successful. You can join the conversation with your product manager and designer colleagues to influence what gets built, not just how it gets built. You can climb the ladder to staff engineer and above, or you can take it easy and focus on your hobbies. But whichever of these you choose, **you have to know how tech companies work**.
