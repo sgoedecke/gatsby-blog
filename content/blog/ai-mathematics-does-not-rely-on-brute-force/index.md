@@ -9,6 +9,9 @@ crossPostText:
     A common view of AI mathematics is that the LLM generates millions of candidate ideas and then checks them with Lean to try and luck into a correct proof. As far as I can tell, this view is just plain wrong.
   linkedin: |-
     There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier. For instance, you might explain the recent flood of AI-driven results in mathematics by saying that AI models are guessing at millions of candidate proofs and then checking them through Lean to try and luck into a correct one. If this is correct, the fact that Claude can prove the Riemann Hypothesis is no more proof of creativity than the fact that my GPU can (theoretically) produce a valid hash for a Bitcoin block. Is it correct? No. AI mathematics does not rely on brute force.
+crossPosts:
+  x: "https://x.com/i/status/2128701543713034561"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7534467237114445824/"
 ---
 
 
