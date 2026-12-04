@@ -1,11 +1,3 @@
-Using AI requires a strong mind
-like the Palantir
-you're basically disagreeing with a person who's smarter than you all the time
-if you give in and start trusting them you're doomed
-disagreeability (at least to tools) is a good marker of someone who can use AI effectively
-i.e. the core skill is to say "Go, wise one, and figure out what I need" and then do _anything but_ say "great, go do all that" in response
-writing my blogs is like this. 80% of my blogs go out with some point that the AI _hated_ and kept begging me to weaken or rewrite or change. Code isn't this bad but there's ~50% of the time some bugbear issue that the AI really cares about but I don't, and I ruthlessly tell it to ignore that issue
-using AI to copyedit (https://x.com/s8mb/status/2126108683415203967?a=QcndXktgaMOsD5T1gM0&s=20) is like this - if you're strong enough to resist its suggestions that you don't like (and to maintain your own sense of 'what i like' that is meaningfully distinct from the agent) it can be very very helpful. I have made a lot of changes based on AI feedback that I thought were meaningful improvements, and there are many blog posts I just didn't publish because after going back and forth with AI I became convinced I was wrong. 
 
 ---
 I read in your two "What kind of work I want" posts that you value diversity in a company. I don't believe you've written in detail about the benefits of a diverse culture beyond
@@ -31,9 +23,6 @@ you should be recursively self-improving too
 RSI is not just for AIs
 if you get better at choosing what to work on - if you become a more effective agent every month - then the _more effective agent_ next month will be making decisions about how to become more effective
 this compounding effort is ~true in all domains but it doesn't necessarily aim anywhere useful (e.g. the ceiling on "getting really good at Elden Ring" is low)
-
---
-consensus-based authority vs tool-based authority. a lot of people don't like pangram because it directly threatens their mandate to decide within the community what is good/bad AI/non-AI. different standards for evidence/epistemology. not clear that it's wrong, tool-based authority does tend to flatten out nuance in favour of legibility. but obviously the alternative is very silly
 
 --
 
@@ -87,14 +76,6 @@ and that defining the specification will be too complex for humans, so LLMs will
 
 i think there will be more formal methods because the barrier has been talent + time, which LLMs will blow through. but I don't think it's going to eat everything
 
----
-why isn't output caching a good idea?
-models repeat themselves a fair amount (e.g. they come up with a solution via reasoning then restate it in visible output, they write reports then restate them to the user)
-
-visible output is ~6% of billed output; dominated by hidden reasoning (50%) and tool calls (44%). so optimizing visible output even massively can only save a couple of %
-
-minimizing output tokens is mainly about intelligence (fewer steps) and harness tweaking (more efficient tool calls)
----
 
 
 ==

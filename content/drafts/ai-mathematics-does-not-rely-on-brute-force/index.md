@@ -1,0 +1,39 @@
+---
+title: AI mathematics does not rely on brute force
+order: 279
+description: 
+date: '2026-12-04'
+tags: ["ai"]
+crossPostText:
+  x: |-
+    There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier.
+  linkedin: |-
+    There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier. For instance, you might explain the recent flood of AI-driven results in mathematics by saying that AI models are generating millions of candidate proofs and checking them through Lean to try and luck into a correct one. If this is correct, the fact that Claude can prove the Riemann Hypothesis is no more proof of creativity than the fact that my GPU can (theoretically) produce a valid hash for a Bitcoin block. Is it correct? No. AI mathematics does not rely on brute force.
+---
+
+
+There is a [common](https://www.wired.com/story/solving-maths-greatest-problems-was-an-art-form-until-ai/) [view](https://www.lesswrong.com/posts/neHiCSdL4tJDg7Hrm/are-openai-s-math-results-creative-in-an-important-way) that AI "creativity" relies on brute force[^1]: generating millions of candidate ideas that are then tested against some non-AI verifier. For instance, you might [explain](https://x.com/ChombaBupe/status/2128608811405791354?a=sbPn0BArnSAyuz4HW5Y&s=20) the recent flood of AI-driven results in mathematics by saying that AI models are generating millions of candidate proofs and checking them through Lean[^2] to try and luck into a correct one. If this is correct, the fact that Claude can prove the Riemann Hypothesis is no more proof of creativity than the fact that my GPU can (theoretically) produce a [valid hash](/blockchain-for-beginners/#require-proof-of-work) for a Bitcoin block. Is it correct? No. AI mathematics does not rely on brute force.
+
+Our evidence on how AI proofs are generated is limited, because most of this happens behind closed doors in the labs, but I think what evidence we do have comes down decisively in the "AI models produce proofs in a human-like way and then verify with Lean later" camp:
+
+- In OpenAI's August proofs [drop](https://openai.com/index/ten-advances-in-mathematics), they describe the proofs being found, then "prepared into manuscripts" with human assistance, and only after that being formalized in Lean. If Lean was used as part of the proof-discovery process, the formalization would have happened first.
+- OpenAI's October proofs [drop](https://openai.com/index/building-scientific-understanding-with-academic-communities) explicitly claims that the ETH disproof was discovered in "natural language" on October 16 and then formalized on October 17, and that their proof of the local smoothing conjecture was likewise formalized the day after it was discovered.
+- Mathematician Kevin Buzzard [says](https://xenaproject.wordpress.com/2026/07/20/human-mathematicians-are-being-outcounterexampled/) he was told by OpenAI that their May disproof of the Unit Distance conjecture was not formalized in Lean (and that the formalization was done by a separate group a week later).
+- In the same [post](https://xenaproject.wordpress.com/2026/07/20/human-mathematicians-are-being-outcounterexampled), Kevin Buzzard relays the experience of his colleague Akhil Matthew who generated an important counterexample with Sol and had to then go to Fable to produce the Lean formalization.
+- Anthropic's lower-bound work on the Riemann Hypothesis (before the actual proof) was supposedly [produced informally](https://www.anthropic.com/research/riemann-zeta), and then formalized in Lean after Claude wrote the result up in human language.
+- For that same result, Anthropic _released an actual subagent transcript_ that you can read [here](https://assets.claude.com/8a0d1add3c637b858a9a181e98c40e9548c3f44f.pdf): it does not contain "Lean" or "formalization" or any Lean code, but it does contain a ton of natural-language reasoning.
+
+There are some people trying the brute force approach. DeepMind's [AlphaProof](https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/) attempts a formalized approach with some success, and Harmonic's [Aristotle](https://arxiv.org/html/2510.01346v1) kind of does both formal search and natural-language work at the same time (though it's unclear which is more successful). This is definitely a natural idea to have. But it doesn't appear to be the dominant idea in AI-driven mathematics, and definitely isn't behind the results that are making headlines.
+
+Why do people like the brute force explanation so much? This is straying into [diagnosis](/dont-diagnose-your-opponents/), but it seems to me that it helps people preserve their existing belief that it is impossible in principle for AI to have any kind of creative insight. If your notion of an LLM is that it memorizes and regurgitates fragments of human text[^3], the idea that Claude can prove the Riemann Hypothesis is the kind of revelation that could shatter your entire worldview, unless you're able to explain it away. Claude didn't _really_ have an idea for a proof - it stole the ideas of other mathematicians[^4], or the proof itself is nonsense[^5], or, as a last resort, it simply stamped out millions of candidate proofs and happened to get lucky by finding one that passed the Lean check.
+
+
+[^1]: I don't literally mean the CS all-possible-candidates [definition](https://en.wikipedia.org/wiki/Brute-force_search) of brute force, but the colloquial definition of "far more candidate ideas than a human could or would want to check".
+
+[^2]: Lean is a programming language for formalizing and automatically checking mathematical proofs. Since [you can write any proof as a computer program](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence), it's possible to conclusively demonstrate the correctness of any proof by formalizing it in Lean.
+
+[^3]: Always false, but never more false than in today's age of RLVR.
+
+[^4]: If you believe this, do you also think that 2026 was bound to be an _annus mirabilis_ for mathematics whether we had LLMs or not? That'd be a big coincidence, don't you think?
+
+[^5]: Most of these takes seem to come from a misunderstanding of how Lean works: if you start with the standard axioms, and you're targeting the existing definition of the problem (i.e. not one you made up just for the proof), then the chance that the proof is wrong is vanishingly small.
