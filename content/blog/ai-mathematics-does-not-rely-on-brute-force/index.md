@@ -34,7 +34,7 @@ Given all that, why do people like the brute force explanation so much? This is 
 
 [^2]: Lean is a programming language for formalizing and automatically checking mathematical proofs. Since [you can write any proof as a computer program](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence), it's possible to conclusively demonstrate the correctness of any proof by formalizing it in Lean.
 
-[^3]: In the sense that bringing to bear the superhuman speed of a LLM on any problem has "brute force vibes".
+[^3]: In the sense that bringing to bear the superhuman speed of a LLM on any problem has "brute force vibes", or that you might describe [John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann) as a "brute force" mathematician.
 
 [^4]: Always false, but never more false than in today's age of RLVR.
 
