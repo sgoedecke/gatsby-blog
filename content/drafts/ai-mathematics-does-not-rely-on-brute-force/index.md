@@ -3,10 +3,10 @@ title: AI mathematics does not rely on brute force
 order: 279
 description: 
 date: '2026-12-04'
-tags: ["ai"]
+tags: ["ai", "mathematics"]
 crossPostText:
   x: |-
-    There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier.
+    There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier. This view is wrong. AI mathematics does not rely on brute force.
   linkedin: |-
     There is a common view that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier. For instance, you might explain the recent flood of AI-driven results in mathematics by saying that AI models are generating millions of candidate proofs and checking them through Lean to try and luck into a correct one. If this is correct, the fact that Claude can prove the Riemann Hypothesis is no more proof of creativity than the fact that my GPU can (theoretically) produce a valid hash for a Bitcoin block. Is it correct? No. AI mathematics does not rely on brute force.
 ---
