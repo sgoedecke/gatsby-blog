@@ -32,6 +32,7 @@ There's also a sense in which AI natural-language proofs use a kind of brute for
 
 Given all that, why do people like the brute force explanation so much? This is straying into [diagnosis](/dont-diagnose-your-opponents/), but it seems to me that it helps people preserve their existing belief that it is impossible in principle for AI to have any kind of creative insight. If your notion of an LLM is that it memorizes and regurgitates fragments of human text[^4], the idea that Claude[^5] can prove the Riemann Hypothesis is the kind of revelation that could shatter your entire worldview, unless you're able to explain it away. Claude didn't _really_ have an idea for a proof - it stole the ideas of other mathematicians[^6], or the proof itself is nonsense[^7], or, as a last resort, it simply stamped out millions of candidate proofs and happened to get lucky by finding one that passed the Lean check.
 
+edit: the author of one of the tweets I linked [replied](https://x.com/ChombaBupe/status/2129187429953233240?a=JTl1lUnTLsAiW3vXkAU&s=20), arguing that even if LLMs don't work directly in Lean, they're still exploring millions of possibilities (perhaps via MCTS, beam search, etc[^8]). I think it's useful here to remember that the [question](https://x.com/gerardsans/status/2128148187453997321?a=kfrSXpc3PIdxtWfFfEU&s=20) [at stake](https://x.com/ChombaBupe/status/2128610562313539902?a=IMPy1NKBEOWUASht_3I&s=20) is whether AI proofs count as "intelligence" or as "just raw power". If you don't believe the models are running every theory against Lean, the "just raw power"[^9] view becomes very hard to defend: **a model smart enough to propose and verify millions of candidate Riemann Hypothesis proofs on its own is clearly a model that's engaging in human-like reasoning**.
 
 [^1]: I don't literally mean the CS all-possible-candidates [definition](https://en.wikipedia.org/wiki/Brute-force_search) of brute force, but the colloquial definition of "far more candidate ideas than a human could or would want to check".
 
@@ -46,3 +47,7 @@ Given all that, why do people like the brute force explanation so much? This is 
 [^6]: If you believe this, do you also think that 2026 was bound to be an _annus mirabilis_ for mathematics whether we had LLMs or not? That'd be a big coincidence, don't you think?
 
 [^7]: Most of these takes seem to come from a misunderstanding of how Lean works: if you start with the standard axioms, and you're targeting the existing definition of the problem (i.e. not one you made up just for the proof), then the chance that the proof is wrong is vanishingly small.
+
+[^8]: For the reasons [I wrote about in 2024](/mcts-and-llms/), I think the AI labs are probably using some kind of MCTS in training, but I'd be very surprised if they were doing anything other than just running a lot of autoregressive agent loops at inference time.
+
+[^9]: Of course, as I said, the _quantity_ of human-like reasoning coming out of an agent swarm is plausibly a kind of "brute force", but it's the kind of brute a John von Neumann might do, not the kind of brute force a Bitcoin mining rig does.

@@ -14,4 +14,7 @@ added a Patreon, why not
 todo: breakdown posts by tags
 todo: breakdown posts by traffic
 
+todo: count emails (and LI messages?)
+Everyone wants to get on a call with me
+
 inoreader subscriptions: https://www.inoreader.com/feed-analytics/0FlRFDfg1/seangoedecke-com-rss-feed - 1k, top 1%, see other blogs - surfaced by OpenAI dots
