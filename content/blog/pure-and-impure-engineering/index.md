@@ -31,6 +31,9 @@ crossPostText:
     Why do solo game developers tend to get into fights with big tech engineers? Why do high-profile external hires to large companies often fizzle out? Why is AI-assisted development amazing for some engineers and completely useless for others?
 
     I think it’s because some engineers are doing very different kinds of work to other engineers. Those two types of engineers often assume their counterparts are simply incompetent, but they’re really just working in different fields.
+crossPosts:
+  x: "https://x.com/i/status/2129695585347469391"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7535461277922480128/"
 ---
 
 Why do solo game developers tend to get into fights with big tech engineers? Why do high-profile external hires to large companies often fizzle out? Why is AI-assisted development amazing for some engineers and completely useless for others?
