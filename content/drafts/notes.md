@@ -1,3 +1,8 @@
+What would it even mean to solve alignment?
+
+Full understanding of a mind? The ability to predict a bounded set of possible actions (e.g. excluding "take over the world")?
+
+Like predicting "how can we make a safe rock": shape it like X so it can't bounce, file off any sharp points, wrap it in bubble wrap, grind it to gravel...? obviously its safety depends on its interaction _with the world_, not on the rock itself
 
 ---
 I read in your two "What kind of work I want" posts that you value diversity in a company. I don't believe you've written in detail about the benefits of a diverse culture beyond
