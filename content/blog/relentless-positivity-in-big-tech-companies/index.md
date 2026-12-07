@@ -9,6 +9,9 @@ crossPostText:
     At big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. The more positive your vibes are, the less ground you have to concede.
   linkedin: |-
     At big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. You must develop a reflex of positivity in the same way that a boxer develops the reflex of "shelling up": bringing your gloves in tight against your temples and tucking your elbows close to your ribs. The more positive your vibes are, the less ground you have to concede.
+crossPosts:
+  x: "https://x.com/i/status/2129841727565377789"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7535607420186771456/"
 ---
 
 In big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. As a general rule, you should to try to be as positive as you can at all times. Better yet, you should build a _reflex_ of positivity, so you can react in the right way without having to think about it.
