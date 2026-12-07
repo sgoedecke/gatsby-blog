@@ -8,7 +8,7 @@ crossPostText:
   x: |-
     At big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy.
   linkedin: |-
-    At big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy.
+    At big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. You must develop a reflex of positivity in the same way that a boxer develops the reflex of "shelling up": bringing your gloves in tight against your temples and tucking your elbows close to your ribs.
 ---
 
 At big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy.
