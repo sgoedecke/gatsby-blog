@@ -39,7 +39,7 @@ There is not a negative word in this. It doesn't even say "but we can't do it ri
 
 ### Exceptions to the rule
 
-Like all rules, strategically breaking it can sometimes be valuable. You should never be angry at work, but showing a bit of anger is occasionally a [good tactic](/you-should-never-be-angry-at-work/#a-little-bit-of-professional-anger). You should always be positive, but occasionally letting that positivity slip can be a good tactic as well. For instance, in private conversations it can build rapport to show that yes, you understand that the situation is messed up or that a particular person is impossible to work with.
+Strategically breaking any rule can sometimes be valuable. You should never be angry at work, but showing a bit of anger is occasionally a [good tactic](/you-should-never-be-angry-at-work/#a-little-bit-of-professional-anger). You should always be positive, but occasionally letting that positivity slip can be a good tactic as well. For instance, in private conversations it can build rapport to show that yes, you understand that the situation is messed up or that a particular person is impossible to work with.
 
 I have seen some very senior managers be openly rude and negative with good results. My best interpretation of this is that it is both a circuit breaker (indicating that this situation is serious enough to talk bluntly) and a political flex (indicating that the speaker is powerful enough to be able to do what they like). I don't recommend this tactic to engineers - you're simply [not powerful enough](/playing-politics/) to flout social norms without consequence - but if you're willing to pay the long-term penalties[^6] it probably does pay off in the short-term.
 
