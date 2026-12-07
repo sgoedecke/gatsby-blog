@@ -37,7 +37,7 @@ crossPosts:
   linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7526023371059355648/"
 ---
 
-"Glue work" is an concept Tanya Reilly [came up with](https://www.noidea.dog/glue) in 2019. The idea is that there's a large amount of unglamorous work that every team needs in order to be efficient: updating the docs and roadmap, addressing technical debt, onboarding engineers, making sure people talk to their counterparts on other teams, noticing strands that are getting dropped, and so on. Practical, naive engineers gravitate to this work because it's obviously useful, but at promo or bonus time they're ignored in favor of the engineers who did more visible work (like delivering new features).
+"Glue work" is a concept Tanya Reilly [came up with](https://www.noidea.dog/glue) in 2019. The idea is that there's a large amount of unglamorous work that every team needs in order to be efficient: updating the docs and roadmap, addressing technical debt, onboarding engineers, making sure people talk to their counterparts on other teams, noticing strands that are getting dropped, and so on. Practical, naive engineers gravitate to this work because it's obviously useful, but at promo or bonus time they're ignored in favor of the engineers who did more visible work (like delivering new features).
 
 I think this concept is excellent. It's why I keep saying that [shipping projects is so hard](/how-to-ship) - if you're the kind of engineer who's used to just putting their head down and writing code, you won't have the tools to do the glue work that is actually needed to deliver anything successfully. Pure hackers don't ship. You need to be able to actually deal with the friction in a large organization in order to deliver value.
 
