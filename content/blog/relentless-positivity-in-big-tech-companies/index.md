@@ -14,7 +14,7 @@ crossPosts:
   linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7535607420186771456/"
 ---
 
-In big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. As a general rule, you should to try to be as positive as you can at all times. Better yet, you should build a _reflex_ of positivity, so you can react in the right way without having to think about it.
+In big tech companies, relentless positivity is at the same time a cultural norm, a political tactic, and a survival strategy. As a general rule, you should try to be as positive as you can at all times. Better yet, you should build a _reflex_ of positivity, so you can react in the right way without having to think about it.
 
 ### Positivity is a defense mechanism
 
