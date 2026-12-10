@@ -1,3 +1,5 @@
+
+--
 What would it even mean to solve alignment?
 
 Full understanding of a mind? The ability to predict a bounded set of possible actions (e.g. excluding "take over the world")?
