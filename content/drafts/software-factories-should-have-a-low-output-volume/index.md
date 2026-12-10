@@ -3,14 +3,12 @@ title: Software factories should have a low output volume
 order: 281
 description: 
 date: '2026-12-10'
-tags: ["tech companies"]
+tags: ["ai"]
 crossPostText:
   x: |-
-    Everyone’s talking about software factories. The idea is that you can use an agentic system to automate the entire inner loop of the software engineering process: taking in requirements, drafting changes, reviewing and testing code, approving the change, and shipping it.
+    If a software factory is producing more code than a human engineer can read, something has gone wrong. A software factory that only produced one small PR a day would likely be far more useful than one that produced a thousand, so long as that one PR was actually good.
   linkedin: |-
-    Everyone’s talking about software factories. The idea is that you can use an agentic system to automate the entire inner loop of the software engineering process: taking in requirements, drafting changes, reviewing and testing code, approving the change, and shipping it. For instance, you might tell your Copilot instance to poll Reddit for complaints about your app and automatically fix them. In this world, the job of the software engineer is maintaining that system, instead of doing any of the actual code-writing and bug-fixing.
-
-    I have lots of thoughts about software factories.
+    If a software factory is producing more code than a human engineer can read, something has gone wrong. A software factory that only produced one small PR a day would likely be far more useful than one that produced a thousand, so long as that one PR was actually good.
 ---
 
 Everyone's talking about software factories. The idea is that you can use an agentic system to automate the entire inner loop of the software engineering process: taking in requirements, drafting changes, reviewing and testing code, approving the change, and shipping it. For instance, you might tell your Copilot instance to poll Reddit for complaints about your app and automatically fix them. In this world, the job of the software engineer is maintaining that system, instead of doing any of the actual code-writing and bug-fixing.
