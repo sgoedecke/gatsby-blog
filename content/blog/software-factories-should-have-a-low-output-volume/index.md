@@ -9,6 +9,8 @@ crossPostText:
     I think it's a catastrophic mistake for software factories to target volume. My ideal software factory would produce one small PR a day, but that one PR would be actually good.
   linkedin: |-
     If a software factory is producing more code than a human engineer can read, something has gone wrong. A software factory that only produced one small PR a day would likely be far more useful than one that produced a thousand, so long as that one PR was actually good.
+crossPosts:
+  x: "https://x.com/i/status/2131149098837487735"
 ---
 
 A "software factory" is an agentic system that automates the entire software engineering loop[^1]: taking in requirements, drafting changes, reviewing and testing code, and shipping it to production. Proponents of this idea believe that the job of the software engineer will become maintaining that factory, instead of doing any of the actual code-writing and bug-fixing.
