@@ -11,6 +11,8 @@ crossPostText:
     Software bugs are socially constructed. They're not "real" in the sense that speed and memory usage are. The speed of a software program is a brute fact about that program, totally independent from any human judgement. But whether a software program has bugs is not a fact about the program, but a fact about the relationship between the program and the humans who use and maintain it. 
     
     Once you understand all this, I think it's pretty clear that nobody can write bug-free code. It doesn't matter if you're a 10x developer or a swarm of superintelligent AIs: thinking you can write bug-free code is a category error, akin to thinking you can draw a circle with four corners.
+crossPosts:
+  x: "https://x.com/i/status/2131887029067698602"
 ---
 
 Software bugs are socially constructed. They're not "real" in the sense that speed and memory usage are. The speed of a software program is a brute fact about that program, totally independent[^1] from any human judgement. But whether a software program has bugs is not a fact about the _program_, but a fact about the relationship between the program and the humans who use and maintain it.
