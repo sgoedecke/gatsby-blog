@@ -10,6 +10,7 @@ I added little icons for when I get comments on HN/lobsters/reddit
 I set up PikaPods/Umami analytics. Way more granular but like 1/3rd the traffic that server-side analytics reports: some combination of adblocking and scraping making up the difference.
 
 added a Patreon, why not
+not putting blog posts up there but off-genre stuff like brief model impressions: https://www.patreon.com/seangoedecke/posts/model-gpt-6-3-178110226
 
 todo: breakdown posts by tags
 todo: breakdown posts by traffic
