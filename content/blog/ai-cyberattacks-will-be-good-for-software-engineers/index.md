@@ -11,6 +11,8 @@ crossPostText:
     The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebuilt. Thin stone walls were replaced with thick earth ramparts that could absorb the impact of cannon. Bastions were made squat and strong, so the recoil of defensive artillery would not tear them apart. The amount of money spent on this work was staggering: between the 1530s and 1550s, fortification expenses increased seven hundred percent, and the salary of skilled engineers often doubled. Expensive or not, it had to be done.
 
     For similar reasons, AI cyberattacks will make the 2030s a good time to be a software engineer.
+crossPosts:
+  x: "https://x.com/i/status/2132249307617075656"
 ---
 
 The 1500s was a good time to be a stonemason. The advent of gunpowder artillery in Europe meant that existing fortifications had to be completely redesigned and rebuilt. Thin stone walls were replaced with thick earth ramparts that could absorb the impact of cannon. Bastions were made squat and strong, so the recoil of defensive artillery would not tear them apart. The amount of money spent on this work was [staggering](https://www.academia.edu/12231470/Construction_and_Destruction_of_Military_Architecture_in_the_Mid_16th_Century_Low_Countries_Some_Observations_on_Labour_Force_2006_): between the 1520s and 1550s, fortification expenses increased _seven hundred percent_, and the salary of skilled engineers often [doubled](https://gwern.net/doc/history/medici/1968-rubinstein-florentinestudies.pdf#page=540). Expensive or not, it had to be done. The old fortresses simply could not stand against cannon.
