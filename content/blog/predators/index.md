@@ -33,6 +33,7 @@ crossPostText:
     Helping other people feels good. That’s doubly true when those people are from other parts of the company. It feels like you’re having the kind of cross-org impact that a staff+ engineer ought to be having. But helping other parts of the org is not your main job. Delivering projects is your main job.
 crossPosts:
   x: "https://x.com/i/status/2130890908229087405"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7538093079963267072/"
 ---
 
 If you're a competent software engineer at a large tech company, your time is in very high demand. Lots of people will want you to do things[^1]. You should be very selective about how you handle these requests, and definitely avoid saying yes to everyone.
