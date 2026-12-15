@@ -21,6 +21,7 @@ popular: true
 tags: ["software design", "ai"]
 crossPosts:
   x: "https://x.com/i/status/2112042633233150403"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7538565184794251264/"
 crossPostText:
   x: |-
     When designing software, the requirements you don’t have are as important as the requirements you do. Identifying what you can compromise on — what can be slow, or stale, or inflexible — is usually the key to an elegant design.
