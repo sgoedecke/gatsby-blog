@@ -21,7 +21,7 @@ popularity:
 tags: ["book reports"]
 crossPostText:
   x: |-
-    Keith Johnstone’s book ‘Impro' is a handbook for running a cult.
+    To anyone familiar with San Francisco software engineering culture, it should be pretty clear why "Impro" is so popular. The line between a startup and a cult is thin.
   linkedin: |-
     Here’s the big idea in Keith Johnstone’s book Impro:
 

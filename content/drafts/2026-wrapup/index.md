@@ -19,3 +19,20 @@ todo: count emails (and LI messages?)
 Everyone wants to get on a call with me
 
 inoreader subscriptions: https://www.inoreader.com/feed-analytics/0FlRFDfg1/seangoedecke-com-rss-feed - 1k, top 1%, see other blogs - surfaced by OpenAI dots
+
+posts I felt were underrated (or I just liked the most):
+https://www.seangoedecke.com/luddites-and-ai-datacenters/
+https://www.seangoedecke.com/what-requirements-dont-you-have/
+https://www.seangoedecke.com/ai-is-driving-a-boom-in-modestly-successful-software/
+https://www.seangoedecke.com/they-really-do-think-ai-might-kill-everyone/
+https://www.seangoedecke.com/selling-out/
+https://www.seangoedecke.com/local-models-will-not-win/
+https://www.seangoedecke.com/ai-gpus-live-longer-than-three-years/
+https://www.seangoedecke.com/anti-ai-nostalgia/
+https://www.seangoedecke.com/the-left-wing-case-for-ai/
+https://www.seangoedecke.com/big-tech-needs-big-egos/
+https://www.seangoedecke.com/insider-amnesia/
+https://www.seangoedecke.com/screwing-up/
+https://www.seangoedecke.com/addicted-to-being-useful/
+
+i wrote a lot about the Luddites and AI. This was typically not very popular but it helped me better understand what I believe

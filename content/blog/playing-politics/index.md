@@ -26,8 +26,6 @@ tags: ["tech companies", "good engineers"]
 crossPostText:
   x: |-
     Software engineers are often told to “start playing politics”, but most engineers have no idea what that means.
-
-    Their reference point for “playing politics” comes from fiction like Game of Thrones.
   linkedin: |-
     Software engineers are often told to “start playing politics”, but most engineers have no idea what that means.
 
