@@ -29,6 +29,9 @@ crossPostText:
     Why does AI slop feel so bad to read?
   linkedin: |-
     I don’t like reading obviously AI-generated content on Twitter. There’s a derogatory term for it: AI “slop”, which means something like “AI content presenting itself as human”, or even just “unwanted AI content”. But I have no problem reading AI-generated content when I talk to Copilot or ChatGPT. Why is that?
+crossPosts:
+  x: "https://x.com/i/status/2132792974962798769"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7538558667453800448/"
 ---
 
 I don't like reading obviously AI-generated content on Twitter. There's a derogatory term for it: AI "slop"[^1], which means something like "AI content presenting itself as human", or even just "unwanted AI content". But I have no problem reading AI-generated content when I talk to Copilot or ChatGPT. Why is that?
