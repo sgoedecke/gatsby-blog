@@ -1,0 +1,162 @@
+# Daily cross-post queue, top to bottom.
+# Reorder, add, or remove lines to control what gets shared next.
+# Blank lines and `#` comments are ignored; inline `# ...` notes are allowed.
+# To keep a post out of future refills, add `autoShare: false` to its frontmatter.
+# Run `npm run refill-queue` in scripts/cross-post to append unshared posts.
+
+# Popular
+giving-llms-a-personality # 2026-03-03 — Giving LLMs a personality is just good engineering
+playing-politics # 2026-07-14 — What does "playing politics" mean for software engineers?
+luddites-and-ai-datacenters # 2026-04-22 — Blood in the datacenter
+grit-your-teeth-and-ship-it # 2026-09-20 — Grit your teeth and ship it
+simple-work-gets-rewarded # 2026-03-26 — Engineers do get promoted for writing simple code
+the-o3-geoguessr-prompt-did-not-work # 2026-05-21 — The famous o3 "GeoGuessr" prompt did not work
+after-the-ai-bubble # 2025-03-08 — What's next after the AI bubble bursts?
+you-have-to-beat-the-models-at-something # 2026-08-30 — You have to beat the models at something
+impro # 2026-07-19 — Impro is a handbook for running a cult
+the-left-wing-case-for-ai # 2026-05-10 — The left-wing case for AI
+advice-to-a-beginning-software-engineer # 2026-09-26 — Advice to a beginning software engineer
+you-dont-have-to-be-smart-if-you-think-clearly # 2026-07-29 — You don't have to be smart if you can think clearly
+ai-inference-is-obviously-profitable # 2026-06-26 — AI inference is obviously profitable
+heroism # 2026-02-08 — Large tech companies don't need heroes
+softwares-centaur-age-may-last-decades # 2026-10-10 — Software's centaur age may last decades
+do-not-build-the-llm-torture-factory # 2026-10-02 — Do not build the LLM torture factory
+shareholder-value # 2025-07-05 — How to become passionate about delivering shareholder value
+ai-and-informal-science # 2025-10-18 — We are in the "gentleman scientist" era of AI research
+
+# Other unshared posts (newest first)
+ai-cyberattacks-will-be-good-for-software-engineers # 2026-12-13 — AI cyberattacks will be good for software engineers [already on x]
+software-bugs-are-socially-constructed # 2026-12-13 — Software bugs are socially constructed [already on x]
+software-factories-should-have-a-low-output-volume # 2026-12-11 — Software factories should have a low output volume [already on x]
+how-to-read-code # 2026-10-07 — How to read code
+shipping-is-the-foundation # 2026-10-03 — Shipping is the foundation
+superpersuasion-will-look-like-bribery # 2026-10-03 — Superpersuasion will look like bribery
+human-ai-partnerships-are-for-alignment-not-capability # 2026-09-27 — Human-AI partnerships are for alignment, not capability
+you-should-all-be-asking-way-more-questions # 2026-09-25 — You should all be asking way more questions
+system-one-models-can-train-their-own-replacements # 2026-09-20 — System One models like Jev can train their own replacements
+two-techniques-for-working-with-system-one-models # 2026-09-18 — Two techniques for working with System One models
+tell-agents-the-why # 2026-09-15 — Tell agents the why, not just the how
+slow-devex-will-bottleneck-fast-models # 2026-09-14 — Slow developer experience will bottleneck fast models
+dont-build-tools-for-ai-agents # 2026-09-12 — Don't build tools for AI agents
+why-we-should-anthropomorphize-ai-agents # 2026-09-09 — Why we should anthropomorphize AI agents
+radical-responsibility-means-treating-people-like-tools # 2026-09-04 — Radical responsibility means treating people like tools
+how-to-protect-yourself-from-workslop # 2026-09-02 — How to protect yourself from workslop
+selling-out # 2026-08-28 — Selling out
+readers-cant-identify-watermarked-ai-text # 2026-08-21 — Readers can't identify watermarked AI text
+good-writing-is-obvious-not-original # 2026-08-19 — Good writing is obvious, not original
+help-peer # 2026-08-18 — Help peer
+advanced-ai-sycophancy # 2026-08-10 — Advanced AI sycophancy
+how-to-keep-thinking # 2026-08-07 — How to keep thinking
+giving-and-taking-credit # 2026-08-02 — Giving and taking credit in big tech companies
+ai-models-need-moral-support # 2026-07-31 — AI models need moral support to make discoveries
+powerful-ais-might-escape-by-releasing-open-weight-models # 2026-07-23 — Powerful AIs might escape containment by releasing themselves as open-weight models
+c2pa-only-works-if-everything-is-signed # 2026-07-06 — C2PA only works if everything is signed
+saying-the-obvious-thing # 2026-06-27 — Saying the obvious thing
+ai-gpus-live-longer-than-three-years # 2026-06-15 — AI GPUs probably live longer than three years
+working-with-product-managers # 2026-06-08 — Working with product managers
+weird-projects-i-shipped-with-ai # 2026-06-01 — Weird projects I shipped with AI
+build-agents-not-pipelines # 2026-05-31 — Build agents, not pipelines
+prompts-are-technical-debt-too # 2026-05-20 — Prompts are technical debt too
+how-i-use-llms-in-2026 # 2026-05-17 — How I use LLMs as a staff engineer in 2026
+space-ai-datacenters-do-not-have-a-cooling-problem # 2026-05-13 — AI datacenters in space do not have a cooling problem
+ai-makes-weak-engineers-less-harmful # 2026-05-09 — AI makes weak engineers less harmful
+notes-on-incidents # 2026-05-08 — Notes on incidents
+why-hasnt-longer-horizon-training-slowed-ai-progress # 2026-05-07 — Why hasn't longer-horizon training slowed AI progress?
+staff-engineer-archetypes # 2026-05-03 — Why I don't like the "staff engineer archetypes"
+programming-with-ai-agents-as-theory-building # 2026-04-03 — Programming (with AI agents) as theory building
+big-tech-needs-big-egos # 2026-03-14 — Big tech engineers need big egos
+continuous-learning # 2026-02-23 — What's so hard about continuous learning?
+insider-amnesia # 2026-02-23 — Insider amnesia
+generate-skills-afterwards # 2026-02-17 — LLM-generated skills work, if you generate them afterwards
+screwing-up # 2026-02-11 — On screwing up
+getting-the-main-thing-right # 2026-02-05 — Getting the main thing right
+the-dictators-handbook # 2026-01-05 — The Dictator's Handbook and the politics of technical competence
+ai-detection # 2025-12-05 — AI detection tools cannot prove that text is AI-generated
+unblockable # 2025-11-26 — Becoming unblockable
+are-new-models-good # 2025-11-22 — Why it takes months to tell if new AI models are good
+writing-for-ais # 2025-11-14 — Writing for AIs is a good way to reach more humans
+technical-communication # 2025-11-09 — To get better at technical writing, lower your expectations
+why-do-ai-enterprise-projects-fail # 2025-11-03 — Is it worrying that 95% of AI enterprise projects fail?
+ideas-in-agentic-ai-tooling # 2025-10-19 — What have we learned about building agentic AI tools?
+clarity # 2025-10-12 — How I provide technical clarity to non-technical leaders
+agents-and-fallbacks # 2025-09-27 — AI coding agents rely too much on fallbacks
+ai-is-good-news-for-australian-engineers # 2025-09-20 — AI is good news for Australian and European software engineers
+responses-api # 2025-09-09 — The whole point of OpenAI's Responses API is to help them hide reasoning traces
+low-hanging-fruit # 2025-08-26 — Finding the low-hanging fruit
+dont-feed-me-slop # 2025-08-23 — Don't feed me AI slop
+bottomless-pit # 2025-08-13 — The famous "bottomless pit" AI greentext is fake
+philosophy-and-ai-interpretability # 2025-08-06 — AI interpretability has the same problems as philosophy of mind
+avoid-ai-writing # 2025-08-02 — Why I don't allow AI-generated content on my blog
+impressing-people # 2025-08-01 — Trying to impress people you don't respect
+the-refusal-problem # 2025-07-29 — The refusal problem in large language models
+cognitive-core # 2025-07-27 — Can small AI models think as well as large ones?
+my-engineering-values-2025 # 2025-07-25 — What kind of work I want (in 2025)
+do-not-yell-at-the-language-model # 2025-07-24 — Do not yell at the language model
+weathering-the-ai-hype # 2025-07-17 — Vibe coding and the silent AI war inside tech companies
+how-to-actually-use-mcp # 2025-07-17 — How to actually use Model Context Protocol
+idea-mill # 2025-07-15 — Practical notes on getting LLMs to generate new ideas
+llm-user-virtues # 2025-07-14 — The three great virtues of an AI-assisted programmer
+anthropomorphizing-llms # 2025-07-10 — Why we should anthropomorphize LLMs
+learning-from-llms # 2025-07-08 — How I use LLMs to learn new subjects
+being-accountable-for-results # 2025-07-08 — The more senior engineers get, the more results matter
+building-tiny-ai-tools # 2025-07-05 — Building tiny AI tools for developer productivity
+overemployment # 2025-07-03 — What happens when engineers work more than one job
+continuous-ai # 2025-07-02 — Continuous AI in software engineering
+technical-engineering-managers # 2025-06-26 — I don't care if my manager writes code
+juniors-and-ai # 2025-06-20 — What's going to happen to junior engineers?
+your-brain-on-chatgpt # 2025-06-19 — Is this your brain on ChatGPT?
+killswitches # 2025-06-19 — Every service should have a killswitch
+but-yes-not-yes-but # 2025-06-13 — Say "but yes", not "yes but"
+point-by-point-considered-harmful # 2025-06-07 — Arguing point-by-point considered harmful
+john-henry-and-the-llm # 2025-06-03 — John Henry and the large language model
+not-your-codebase # 2025-05-30 — It's not your codebase
+what-is-chatgpt # 2025-05-24 — How does ChatGPT work? What is AI, really?
+practical-ai-techniques # 2025-05-21 — Practical AI techniques for daily engineering work
+becoming-unblockable # 2025-05-17 — Why strong engineers are rarely blocked
+in-these-troubled-times # 2025-05-17 — Practical advice for engineers in these troubled times
+why-cant-ais-have-new-ideas # 2025-05-11 — Why can't language models come up with new ideas?
+character-in-software-engineering # 2025-05-10 — The importance of virtue in software engineering
+how-projects-fail # 2025-05-08 — How projects fail at large tech companies
+magic-prompts # 2025-05-06 — I don't care about your magic prompts
+the-valley-of-engineering-despair # 2025-04-30 — The valley of engineering despair
+debugging # 2025-04-27 — Debugging, emotional resilience, and mental models
+the-anarchy # 2025-04-25 — Anarchy in the East India Company
+side-bets # 2025-04-25 — Senior engineers should make side bets
+lying-to-llms # 2025-04-21 — When you should lie to the language model
+is-ai-wrong # 2025-04-20 — Is using AI wrong? A review of six popular anti-AI arguments
+ai-security # 2025-04-15 — Principles for coding securely with LLMs
+lmsys-slop # 2025-04-14 — Why are model arena leaderboards dominated by slop?
+planning-software # 2025-04-14 — Designing software that could possibly work
+wicked-features # 2025-04-12 — Wicked features
+the-spotlight # 2025-04-12 — Software engineering under the spotlight
+breaking-rules # 2025-04-05 — How strong engineers break the rules and get away with it
+ruthless-managers # 2025-03-31 — In defense of ruthless managers
+tactical-work-in-the-age-of-layoffs # 2025-03-28 — How to work in tech when your job isn't safe
+saying-the-obvious # 2025-03-20 — Engineers should state the obvious
+vibe-coding # 2025-03-15 — Refactoring to understand and "vibe coding"
+model-context-protocol # 2025-03-08 — Model Context Protocol explained as simply as possible
+value-over-replacement # 2025-03-01 — Value over replacement in software engineering
+what-is-important # 2025-03-01 — How I decide what to work on at large tech companies
+solution-space # 2025-02-26 — Paths through the space of all possible solutions
+thoughts-about-engineers # 2025-02-23 — How I know I'm working with a strong engineer
+prompting-reasoning-models # 2025-02-23 — Advice for prompting reasoning models
+weak-managers # 2025-02-22 — Weak engineering managers
+beyond-prompting # 2025-02-21 — Using LLMs effectively isn't about prompting
+learning-from-how-llms-think # 2025-02-15 — Thinking like an LLM
+politics-is-your-responsibility # 2025-01-26 — Playing politics is how senior engineers protect their team
+working-fast-and-slow # 2025-01-25 — How I deal with being way more productive on some days than others
+thinking-clearly # 2025-01-18 — Thinking clearly about software
+on-writing # 2025-01-10 — Writing a tech blog people want to read
+what-makes-strong-engineers-strong # 2025-01-09 — What makes strong engineers strong?
+cynicism # 2025-01-08 — Is it cynical to do what your manager wants?
+point-person # 2024-12-22 — Why some engineers get trusted with high-impact work
+water-impact-of-ai # 2024-10-28 — Talking to ChatGPT costs 5ml of water, not 500ml
+how-llms-work # 2023-11-26 — How LLMs work
+llm-driven-agents # 2023-11-26 — Building LLM-driven agents
+incident-problem-sets # 2021-09-03 — Learning incident response with problem sets
+blockchain-explained-simply # 2021-04-20 — Blockchain explained simply
+boring-incidents # 2021-04-20 — Keep incidents boring
+acing-the-design-interview # 2021-01-01 — Acing the design interview
+acing-the-coding-challenge # 2020-12-25 — Acing the coding challenge
+why-use-x # 2020-12-25 — Writing good technical explanations
+blockchain-for-beginners # 2020-07-29 — Blockchain for beginners

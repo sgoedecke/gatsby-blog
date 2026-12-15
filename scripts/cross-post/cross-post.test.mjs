@@ -1,5 +1,7 @@
 import assert from "node:assert/strict"
-import { readFileSync } from "node:fs"
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import os from "node:os"
+import path from "node:path"
 import { test } from "node:test"
 
 import {
@@ -13,7 +15,14 @@ import {
 } from "./compose.mjs"
 import { fillCrossPostText } from "./fill.mjs"
 import { buildLinkedInPost } from "./linkedin.mjs"
-import { pickCandidates } from "./pick.mjs"
+import {
+  appendToQueue,
+  formatQueue,
+  orderUnsharedPosts,
+  parseQueue,
+  removeFromQueue,
+  shareFromQueue,
+} from "./queue.mjs"
 import {
   readCrossPostText,
   readCrossPosts,
@@ -395,13 +404,16 @@ test("describes X credentials without revealing them", () => {
   )
 })
 
-test("picks /popular posts in page order, then unshared posts at random", () => {
+test("orders unshared /popular posts by score, then the rest newest-first", () => {
   const post = (slug, extra = {}) => ({
     slug,
+    title: slug,
+    date: "2025-01-01",
     popular: false,
     score: 0,
     order: 0,
     crossPosts: {},
+    autoShare: true,
     ...extra,
   })
   const posts = [
@@ -413,36 +425,196 @@ test("picks /popular posts in page order, then unshared posts at random", () => 
       score: 1000,
       crossPosts: { x: "https://x.com/i/status/1" },
     }),
-    post("ordinary-a"),
-    post("ordinary-b"),
-    post("shared-ordinary", { crossPosts: { x: "https://x.com/i/status/2" } }),
+    post("older-post", { date: "2024-05-01", order: 10 }),
+    post("newer-post", { date: "2026-02-01", order: 20 }),
+    post("same-day-newer", { date: "2026-02-01", order: 25 }),
+    post("shared-ordinary", {
+      date: "2026-03-01",
+      crossPosts: { x: "https://x.com/i/status/2" },
+    }),
+    post("timely", { popular: true, score: 999, autoShare: false }),
   ]
-  const candidates = pickCandidates(posts, ["x"], () => 0)
-  assert.deepEqual(candidates.slice(0, 3), [
-    "top-popular",
-    "tied-newer",
-    "low-popular",
-  ])
-  assert.deepEqual(candidates.slice(3).sort(), ["ordinary-a", "ordinary-b"])
 
-  const allShared = posts.map(p => ({ ...p, crossPosts: { x: "url" } }))
-  assert.equal(pickCandidates(allShared, ["x"]).length, posts.length)
+  const forX = orderUnsharedPosts(posts, ["x"])
+  assert.deepEqual(
+    forX.popular.map(p => p.slug),
+    ["top-popular", "tied-newer", "low-popular"]
+  )
+  assert.deepEqual(
+    forX.rest.map(p => p.slug),
+    ["same-day-newer", "newer-post", "older-post"]
+  )
 
   // Shared on X but not LinkedIn still counts as unshared for both.
+  const forBoth = orderUnsharedPosts(posts, ["x", "linkedin"])
   assert.deepEqual(
-    pickCandidates(posts, ["x", "linkedin"], () => 0).slice(0, 2),
-    ["shared-popular", "top-popular"]
+    forBoth.popular.map(p => p.slug),
+    ["shared-popular", "top-popular", "tied-newer", "low-popular"]
   )
+  assert.equal(forBoth.rest[0].slug, "shared-ordinary")
 })
 
-test("never picks posts with autoShare: false", () => {
+test("parses, formats, appends, and removes entries from a queue file", () => {
+  const ordered = {
+    popular: [
+      {
+        slug: "first-post",
+        title: "First Post",
+        date: "2025-06-14",
+        crossPosts: { x: "https://x.com/i/status/1" },
+      },
+    ],
+    rest: [
+      {
+        slug: "second-post",
+        title: "Second Post",
+        date: "2026-01-02",
+        crossPosts: {},
+      },
+    ],
+  }
+  const formatted = formatQueue(ordered, ["x", "linkedin"])
+  assert.match(
+    formatted,
+    /first-post # 2025-06-14 — First Post \[already on x\]/
+  )
+  assert.match(formatted, /second-post # 2026-01-02 — Second Post/)
+  assert.deepEqual(parseQueue(formatted), ["first-post", "second-post"])
+
+  // Deduplicates and ignores comments/blank lines.
+  assert.deepEqual(
+    parseQueue("\n# header\n  alpha # note\nbeta\nalpha\n\n# footer\n"),
+    ["alpha", "beta"]
+  )
+
+  // Removing preserves comments and blank lines.
+  const afterRemove = removeFromQueue(formatted, "first-post")
+  assert.deepEqual(parseQueue(afterRemove), ["second-post"])
+  assert.match(afterRemove, /^# Daily cross-post queue/m)
+  assert.match(afterRemove, /^# Popular$/m)
+  assert.equal(removeFromQueue(afterRemove, "missing"), afterRemove)
+
+  // Appending adds only missing slugs and keeps existing lines intact.
+  const { text, added } = appendToQueue(
+    afterRemove,
+    [
+      ...ordered.popular,
+      ...ordered.rest,
+      {
+        slug: "third-post",
+        title: "Third Post",
+        date: "2026-02-01",
+        crossPosts: {},
+      },
+    ],
+    ["x", "linkedin"]
+  )
+  assert.deepEqual(added, ["first-post", "third-post"])
+  assert.deepEqual(parseQueue(text), [
+    "second-post",
+    "first-post",
+    "third-post",
+  ])
+})
+
+test("shares the next queued post, pruning skipped entries and stopping when empty", async t => {
+  const dir = mkdtempSync(path.join(os.tmpdir(), "cross-post-queue-"))
+  t.after(() => rmSync(dir, { recursive: true, force: true }))
+  const queueFile = path.join(dir, "queue.txt")
+
   const posts = [
-    { slug: "timely", popular: true, score: 999, order: 1, crossPosts: {}, autoShare: false },
-    { slug: "evergreen", popular: false, score: 0, order: 0, crossPosts: {}, autoShare: true },
+    { slug: "done", crossPosts: { x: "u1", linkedin: "u2" }, autoShare: true },
+    { slug: "timely", crossPosts: {}, autoShare: false },
+    { slug: "broken-capture", crossPosts: {}, autoShare: true },
+    { slug: "next-up", crossPosts: {}, autoShare: true },
+    { slug: "partial-fail", crossPosts: {}, autoShare: true },
   ]
-  assert.deepEqual(pickCandidates(posts, ["x"]), ["evergreen"])
-  const allShared = posts.map(p => ({ ...p, crossPosts: { x: "url" } }))
-  assert.deepEqual(pickCandidates(allShared, ["x"]), ["evergreen"])
+
+  // Empty queue stops cleanly.
+  writeFileSync(queueFile, "# nothing left\n")
+  assert.deepEqual(
+    await shareFromQueue({
+      queueFile,
+      posts,
+      platforms: ["x", "linkedin"],
+      share: async () => {
+        throw new Error("should not share")
+      },
+      readRecorded: () => ({}),
+    }),
+    { status: "empty" }
+  )
+
+  // Skips missing, autoShare: false, already-shared, and capture failures;
+  // shares `next-up` and removes it from the queue while keeping `broken-capture`
+  // and `partial-fail`.
+  writeFileSync(
+    queueFile,
+    "# Header\nghost\ndone\ntimely\nbroken-capture\nnext-up # note\npartial-fail\n"
+  )
+  const shared = []
+  const result = await shareFromQueue({
+    queueFile,
+    posts,
+    platforms: ["x", "linkedin"],
+    share: async slug => {
+      if (slug === "broken-capture") throw new Error("capture failed")
+      shared.push(slug)
+      return []
+    },
+    readRecorded: () => ({ x: "u1", linkedin: "u2" }),
+  })
+  assert.deepEqual(result, { status: "shared", slug: "next-up" })
+  assert.deepEqual(shared, ["next-up"])
+  assert.deepEqual(parseQueue(readFileSync(queueFile, "utf8")), [
+    "broken-capture",
+    "partial-fail",
+  ])
+
+  // Partial posting failure keeps the slug in the queue for retry.
+  writeFileSync(queueFile, "partial-fail\n")
+  await assert.rejects(
+    shareFromQueue({
+      queueFile,
+      posts,
+      platforms: ["x", "linkedin"],
+      share: async () => ["linkedin"],
+      readRecorded: () => ({ x: "u1" }),
+    }),
+    /Failed: partial-fail → linkedin/
+  )
+  assert.deepEqual(parseQueue(readFileSync(queueFile, "utf8")), [
+    "partial-fail",
+  ])
+
+  // Dry run does not mutate the queue.
+  writeFileSync(queueFile, "done\nnext-up\n")
+  const dryResult = await shareFromQueue({
+    queueFile,
+    posts,
+    platforms: ["x", "linkedin"],
+    dryRun: true,
+    share: async () => [],
+    readRecorded: () => ({}),
+  })
+  assert.deepEqual(dryResult, { status: "shared", slug: "next-up" })
+  assert.deepEqual(parseQueue(readFileSync(queueFile, "utf8")), [
+    "done",
+    "next-up",
+  ])
+
+  // Single-platform manual run keeps the post queued when another configured
+  // platform still hasn't been posted.
+  writeFileSync(queueFile, "next-up\n")
+  await shareFromQueue({
+    queueFile,
+    posts,
+    platforms: ["x"],
+    requiredForRemoval: ["x", "linkedin"],
+    share: async () => [],
+    readRecorded: () => ({ x: "u1" }),
+  })
+  assert.deepEqual(parseQueue(readFileSync(queueFile, "utf8")), ["next-up"])
 })
 
 test("reads the opening paragraphs from Markdown as the page shows them", () => {
