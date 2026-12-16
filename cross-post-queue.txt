@@ -5,7 +5,6 @@
 # Run `npm run refill-queue` in scripts/cross-post to append unshared posts.
 
 # Popular
-giving-llms-a-personality # 2026-03-03 — Giving LLMs a personality is just good engineering
 playing-politics # 2026-07-14 — What does "playing politics" mean for software engineers?
 luddites-and-ai-datacenters # 2026-04-22 — Blood in the datacenter
 grit-your-teeth-and-ship-it # 2026-09-20 — Grit your teeth and ship it
