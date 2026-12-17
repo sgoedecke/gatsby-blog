@@ -1,3 +1,17 @@
+proof-of-work system for web traffic
+to prevent LLM-driven bot spam traffic, which is currently taking a big % of internet traffic
+ideally you'd charge a fraction of a cent but the logistics are not possible
+so instead: for a HTTP GET, you must pass a pair of X-Nonce and X-Nonce-Hash headers, such  that the hash header is the hash of the rest of the request, and such that the hash ends with "00".
+basically bitcoin PoW 
+really only punishes servers that are making millions of arbitrary requests
+how to get initial client penetration? would a browser extension work?
+
+
+
+---
+
+
+---
 
 What would it even mean to solve alignment?
 
