@@ -9,6 +9,9 @@ crossPostText:
     Remember when internet communities seemed fresh and exciting, and you were always learning new things? In fact, all of that is still happening. It's just not happening to you, because you got old.
   linkedin: |-
     The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no real social media, and what there was — LiveJournal, MySpace — was very different to today’s. Randall Munroe’s comic Internet Friends has triggered a new wave of nostalgia for this old internet. Remember when you could make friends by chatting with random people online? Remember when internet communities seemed fresh and exciting, and you were always learning new things? In fact, all of that is still happening. It's just not happening to _you_, because you got old.
+crossPosts:
+  x: "https://x.com/i/status/2133688307015888977"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7539454000102801409/"
 ---
 
 The internet was a very different place before 2005. Online discussion happened in forums and IRC channels, which were usually run as a labor of love. There was no real social media, and what there was - LiveJournal, MySpace - was very different to today's[^1]. Randall Munroe's comic [Internet Friends](https://xkcd.com/3338/) has triggered a new wave of nostalgia for this old internet. Remember when you could make friends by chatting with random people online? Remember when internet communities seemed fresh and exciting, and you were always learning new things? Remember when the world seemed like an open expanse of possibility? In fact, all of that is still happening. It's just not happening to _you_, because you got old.
