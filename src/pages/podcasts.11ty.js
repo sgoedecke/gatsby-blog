@@ -42,7 +42,12 @@ const podcasts = [
   {
     name: "Grammar Girl Podcast",
     url: "https://open.spotify.com/episode/3MrvW07qQhtElS5Htboys9?si=BR0gtJgmSjS9xjZsA00OOA",
-    about: "talking about how LLMs and humans use the em-dash.",
+    about: html`talking about how LLMs and humans use the em-dash (plus a <a href="https://podcasts.apple.com/us/podcast/writing-for-ai-and-the-flaws-of-ai/id173429229?i=1000778007297" target="_blank" rel="noreferrer">bonus episode</a> about AI detectors and "writing for AI").`,
+  },
+  {
+    name: "Overcommitted",
+    url: "https://podcasts.apple.com/us/podcast/how-staff-engineers-impact-software-projects-and/id1804549260?i=1000751195314",
+    about: `talking about "pure" and "impure" engineering, legible vs illegible work, and what staff engineers actually do.`,
   },
   {
     name: "The Staff Plus Journey",
