@@ -11,6 +11,9 @@ crossPostText:
     Is it time to start burning down datacenters?
 
     I'm not convinced that the anti-AI neo-Luddites really are the inheritors of Luddism. The Luddites were men striking back against the local factories harming their jobs. That simply isn't the case with AI.
+crossPosts:
+  x: "https://x.com/i/status/2133638426045882846"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7539404120416432128/"
 ---
 
 Is it time to start burning down datacenters?
