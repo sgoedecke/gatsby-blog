@@ -1,5 +1,5 @@
 ---
-title: The internet didn't get worse, you got old
+title: The internet didn't get worse, you just got old
 order: 284
 description: 
 date: '2026-12-18'
