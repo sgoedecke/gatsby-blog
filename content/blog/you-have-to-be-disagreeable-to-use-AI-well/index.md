@@ -3,10 +3,21 @@ title: You have to be disagreeable to use AI well
 order: 278
 description: 
 date: '2026-12-01'
+popular: true
 popularity:
   hackerNews:
     urls:
       - 'https://news.ycombinator.com/item?id=50925606'
+    points: 52
+    comments: 13
+    threads: 1
+  score: 78
+  lobsters:
+    urls: []
+    points: 0
+    comments: 0
+    threads: 0
+  manual: 0
 tags: ["ai", "writing"]
 crossPostText:
   x: |-

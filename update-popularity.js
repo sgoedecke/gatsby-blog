@@ -79,7 +79,7 @@ const isThisBlogPost = (url, slug) => {
 
     return (
       parsed.hostname.replace(/^www\./, "") === "seangoedecke.com" &&
-      normalizePath(parsed.pathname) === slug
+      normalizePath(parsed.pathname).toLowerCase() === slug.toLowerCase()
     )
   } catch {
     return false

@@ -346,3 +346,24 @@ test("network failures propagate without producing an updated post", async () =>
     /Network unavailable/
   )
 })
+
+test("matches HN stories whose URL differs from the slug only by case", async () => {
+  const raw = matter.stringify("\nBody\n", {
+    title: "Example",
+    date: "2026-09-08",
+    popularity: {
+      hackerNews: { urls: ["https://news.ycombinator.com/item?id=999"] },
+    },
+  })
+  const fetchJson = async () => ({
+    type: "story",
+    score: 52,
+    descendants: 13,
+    url: "https://www.seangoedecke.com/use-ai-well/",
+  })
+  const result = await updatePost(raw, "/use-AI-well/", { now, fetchJson })
+  const { hackerNews } = matter(result.nextRaw).data.popularity
+
+  assert.equal(hackerNews.points, 52)
+  assert.equal(hackerNews.comments, 13)
+})
