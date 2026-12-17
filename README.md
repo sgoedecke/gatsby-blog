@@ -99,14 +99,20 @@ Edits to existing posts don't trigger it, and pushes that add more than three
 posts are skipped as bulk changes. The code lives in `scripts/cross-post`.
 
 It also runs daily at 14:17 UTC (about 10am US Eastern) to share one older post
-on X and LinkedIn. It works down the [/popular](https://www.seangoedecke.com/popular/)
-list in page order, skipping posts already on both, then picks unshared posts at
-random. Once every post has been shared, it picks any post at random. Each run
-only posts to the platforms the post isn't on yet, and platforms without secrets
-are left out. That's about $0.22 a day for X. To pause it, disable the workflow
-in the Actions tab. To keep a post out of the rotation (for example because it's too
-timely to share later), add `autoShare: false` to its frontmatter. If a
-post's screenshots or excerpt can't be built, it tries the next one.
+on X and LinkedIn from `cross-post-queue.txt` (top to bottom). Once a post has
+been shared to every configured platform, the workflow removes it from
+`cross-post-queue.txt` in the same commit that records its `crossPosts` links.
+Reorder, add, or delete lines in `cross-post-queue.txt` to control what goes out
+next. When the queue runs out, daily runs stop with a warning instead of picking
+at random; run `npm run refill-queue` in `scripts/cross-post` to append any
+unshared eligible posts (remaining [/popular](https://www.seangoedecke.com/popular/)
+posts first, then the rest newest-first; pass `--replace` to rebuild the file
+from scratch). Each run only posts to the platforms the post isn't on yet, and
+platforms without secrets are left out. That's about $0.22 a day for X. To pause
+it, disable the workflow in the Actions tab or empty `cross-post-queue.txt`. To
+keep a post out of the queue permanently (for example because it's too timely to
+share later), add `autoShare: false` to its frontmatter. If a post's screenshots
+or excerpt can't be built, it tries the next queued post.
 
 To preview a post without posting, run `npm ci && npx playwright install chromium`
 in `scripts/cross-post`, then `npm run preview -- --slug <slug>`. The text and

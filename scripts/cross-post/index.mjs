@@ -14,7 +14,13 @@ import { parseArgs } from "node:util"
 import { resolveCrossPostText } from "./compose.mjs"
 import { linkedInCredentialsFromEnv, postToLinkedIn } from "./linkedin.mjs"
 import { capturePost, waitForLive } from "./page.mjs"
-import { isSharedEverywhere, loadPosts, pickCandidates } from "./pick.mjs"
+import {
+  DEFAULT_QUEUE_FILE,
+  isSharedEverywhere,
+  loadPosts,
+  removeSlugFromQueueFile,
+  shareFromQueue,
+} from "./queue.mjs"
 import {
   readCrossPostText,
   readCrossPosts,
@@ -36,9 +42,9 @@ const usage = `Usage:
   node index.mjs --changed <before-sha>..<after-sha> [options]
   node index.mjs --pick-old [--platforms x,linkedin] [--dry-run]
 
---pick-old shares one older post: the next /popular post not yet on every
-platform, or a random unshared post once those run out. Only platforms with
-credentials configured count (all of them in a dry run).
+--pick-old shares the next post from cross-post-queue.txt (top to bottom) and
+removes it from the queue once shared. When the queue is empty, it stops with a
+warning instead of picking at random.
 
 Options:
   --dry-run              Capture screenshots and compose text without posting
@@ -46,6 +52,7 @@ Options:
   --no-wait              Don't wait for the post URL to go live
   --force                Post even to platforms already recorded in the post's
                          crossPosts frontmatter
+  --queue <path>         Path to the daily queue file (default: ${DEFAULT_QUEUE_FILE})
   --out <dir>            Where to write previews (default: scripts/cross-post/out)`
 
 function newPostSlugs(range) {
@@ -226,16 +233,27 @@ async function crossPost(slug, options) {
   return failures
 }
 
-async function shareOldPost({ dryRun, force, out, platforms: requested }) {
+function configuredPlatforms(list = PLATFORMS) {
+  const credentials = {
+    x: xCredentialsFromEnv,
+    linkedin: linkedInCredentialsFromEnv,
+  }
+  return list.filter(platform => credentials[platform]())
+}
+
+async function shareOldPost({
+  dryRun,
+  force,
+  out,
+  platforms: requested,
+  queueFile,
+}) {
   // Without this, a platform with no secrets would never get recorded, and
-  // the same post would be picked every day.
+  // the same post would stay stuck at the top of the queue every day.
   const platforms = dryRun
     ? requested
     : requested.filter(platform => {
-        const configured = {
-          x: xCredentialsFromEnv,
-          linkedin: linkedInCredentialsFromEnv,
-        }[platform]()
+        const configured = configuredPlatforms([platform]).length > 0
         if (!configured) {
           annotate(
             "warning",
@@ -246,42 +264,43 @@ async function shareOldPost({ dryRun, force, out, platforms: requested }) {
       })
   if (!platforms.length) throw new Error("No platforms to share to.")
 
-  const posts = loadPosts(repoRoot)
-  const alreadyShared = new Set(
-    posts
-      .filter(post => isSharedEverywhere(post, platforms))
-      .map(post => post.slug)
-  )
-  const candidates = pickCandidates(posts, platforms)
-  for (const slug of candidates.slice(0, MAX_PICK_ATTEMPTS)) {
-    let failed
-    try {
-      failed = await crossPost(slug, {
-        dryRun,
-        platforms,
-        wait: false,
-        // Only true once every post has been shared and we're going around again.
-        force: force || alreadyShared.has(slug),
-        out,
-      })
-    } catch (error) {
-      // Couldn't capture or compose this post (nothing was posted), so try the
-      // next one rather than getting stuck on it every day.
-      annotate("warning", `Skipping ${slug}: ${error.message}`)
-      continue
-    }
-    if (failed.length) {
-      throw new Error(
-        `Failed: ${failed.map(platform => `${slug} → ${platform}`).join(", ")}`
-      )
-    }
-    return
+  const queueLabel = path.relative(repoRoot, queueFile) || queueFile
+  const result = await shareFromQueue({
+    queueFile,
+    posts: loadPosts(repoRoot),
+    platforms,
+    requiredForRemoval: dryRun ? platforms : configuredPlatforms(PLATFORMS),
+    dryRun,
+    force,
+    maxAttempts: MAX_PICK_ATTEMPTS,
+    share: slug =>
+      crossPost(slug, { dryRun, platforms, wait: false, force, out }),
+    readRecorded: slug =>
+      readCrossPosts(
+        readFileSync(
+          path.join(repoRoot, "content/blog", slug, "index.md"),
+          "utf8"
+        )
+      ),
+    warn: message => annotate("warning", message),
+    log: message => console.log(message),
+  })
+
+  if (result.status === "empty") {
+    annotate(
+      "warning",
+      `Cross-post queue (${queueLabel}) is empty. Run \`npm run refill-queue\` in scripts/cross-post to add posts.`
+    )
+    summarize("_Cross-post queue is empty; nothing was posted._\n")
+  } else if (result.status === "exhausted") {
+    annotate(
+      "warning",
+      `Cross-post queue (${queueLabel}) has no unshared posts left. Run \`npm run refill-queue\` in scripts/cross-post to add posts.`
+    )
+    summarize(
+      "_Cross-post queue has no unshared posts left; nothing was posted._\n"
+    )
   }
-  throw new Error(
-    `Couldn't share any of: ${candidates
-      .slice(0, MAX_PICK_ATTEMPTS)
-      .join(", ")}`
-  )
 }
 
 async function main() {
@@ -294,6 +313,10 @@ async function main() {
       "no-wait": { type: "boolean", default: false },
       force: { type: "boolean", default: false },
       "pick-old": { type: "boolean", default: false },
+      queue: {
+        type: "string",
+        default: path.join(repoRoot, DEFAULT_QUEUE_FILE),
+      },
       out: { type: "string", default: path.join(scriptDir, "out") },
       help: { type: "boolean", default: false },
     },
@@ -312,6 +335,8 @@ async function main() {
   if (unknown.length)
     throw new Error(`Unknown platform(s): ${unknown.join(", ")}`)
 
+  const queueFile = path.resolve(values.queue)
+
   if (values["pick-old"]) {
     if (!values["dry-run"] && platforms.includes("linkedin")) {
       warnIfLinkedInTokenExpiring()
@@ -321,6 +346,7 @@ async function main() {
       dryRun: values["dry-run"],
       force: values.force,
       out: path.resolve(values.out),
+      queueFile,
     })
     return
   }
@@ -357,6 +383,13 @@ async function main() {
       force: values.force,
       out: path.resolve(values.out),
     })
+    if (!values["dry-run"] && !failed.length) {
+      const postFile = path.join(repoRoot, "content/blog", slug, "index.md")
+      const recorded = readCrossPosts(readFileSync(postFile, "utf8"))
+      if (isSharedEverywhere({ crossPosts: recorded }, PLATFORMS)) {
+        removeSlugFromQueueFile(queueFile, slug)
+      }
+    }
     failures.push(...failed.map(platform => `${slug} → ${platform}`))
   }
   if (failures.length) {

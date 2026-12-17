@@ -29,6 +29,9 @@ crossPostText:
     AI systems are human-like because that is the best way to build a capable AI system. You simply cannot build a capable AI system that "just acts like a tool".
   linkedin: |-
     AI skeptics often argue that current AI systems shouldn’t be so human-like. The idea is that language models should explicitly be tools, like calculators or search engines. Although they can pretend to be people, they shouldn’t, because it encourages users to overestimate AI capabilities and (at worst) slip into AI psychosis. However, AI systems are human-like because that is the best way to build a capable AI system. 
+crossPosts:
+  x: "https://x.com/i/status/2133094436544352522"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7538860128905879552/"
 ---
 
 AI skeptics often argue that current AI systems shouldn't be so human-like. The idea - most recently expressed in this [opinion piece](https://thedispatch.com/article/anthropic-askell-philosophy-amodei/) by Nathan Beacom - is that language models should explicitly be tools, like calculators or search engines. Although they _can_ pretend to be people, they shouldn't, because it encourages users to overestimate AI capabilities and (at worst) slip into [AI psychosis](/ai-sycophancy). Here's a representative paragraph from the piece:

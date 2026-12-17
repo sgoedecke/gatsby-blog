@@ -34,13 +34,17 @@ the `cross-post.yml` workflow. Don't call the X or LinkedIn APIs yourself.
 
 Notes:
 
-- A daily scheduled run already shares one older post on X and LinkedIn,
-  working down the /popular list. To share "the next one" now, run the workflow with an empty
-  slug: `-f slug= -f dry_run=false`.
+- A daily scheduled run shares the next post from `cross-post-queue.txt` on X
+  and LinkedIn, removing it from the queue once shared. To see or change what's
+  coming up next, edit `cross-post-queue.txt` directly (reorder, add, or delete
+  lines). To share "the next one" now, run the workflow with an empty slug:
+  `-f slug= -f dry_run=false`. When the queue is empty, daily runs stop with a
+  warning until refilled (`npm run refill-queue` in `scripts/cross-post`).
 
-- Posts with `autoShare: false` in their frontmatter are never picked by the
-  daily run. To keep a post out of it, add that line rather than editing
-  `crossPosts`. Sharing one by slug still works.
+- Posts with `autoShare: false` in their frontmatter are skipped and pruned from
+  the queue (and excluded by `npm run refill-queue`). To keep a post out of
+  daily sharing permanently, add that line rather than editing `crossPosts`.
+  Sharing one by slug still works.
 - The workflow skips platforms already recorded in `crossPosts`, so rerunning
   a partly failed run only retries what failed. Only add `-f force=true` if
   the user explicitly asks to post the same article again.
