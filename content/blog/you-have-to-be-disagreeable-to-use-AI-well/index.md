@@ -3,6 +3,10 @@ title: You have to be disagreeable to use AI well
 order: 278
 description: 
 date: '2026-12-01'
+popularity:
+  hackerNews:
+    urls:
+      - 'https://news.ycombinator.com/item?id=50925606'
 tags: ["ai", "writing"]
 crossPostText:
   x: |-
@@ -53,6 +57,9 @@ You must maintain your own sense of what you like that is completely independent
 Here's a good general rule: you should never accept more than half of your AI agent's suggestions. If you find yourself accepting more than that, it's a warning sign that your will is slipping - that you've mentally given in to the pull of the palantir, and you're losing the ability to exercise control over the work.
 
 Don't be cowed by the fact that the AI agent knows more than you. You are the one with [skin in the game](https://en.wikipedia.org/wiki/Skin_in_the_Game_(book)), not it. You are the one who is going to have to be accountable for your work: in front of your peers, your bosses, and the users who end up interacting with what you build or what you write. It doesn't matter if the AI is happy with the solution you come up with; it matters whether _you_ are happy with it.
+
+
+edit: this post got some [comments](https://news.ycombinator.com/item?id=50925606) on Hacker News. Many commenters seem to think I'm talking about berating the model about its mistakes or arguing with it, which is not what I mean at all. I agree that's a bad idea. Instead, I think you should simply reject most of its suggestions with a brief "I don't like 1 or 3, do 2".
 
 
 [^1]: A mystical scrying stone that, while always accurate, can be twisted by Sauron into lying to its user by omission.
