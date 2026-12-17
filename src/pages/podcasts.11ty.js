@@ -54,6 +54,11 @@ const podcasts = [
     url: "https://shows.acast.com/dead-code/episodes/frankensteins-system-with-sean-goedecke",
     about: `talking about generic vs concrete system design, and some of the pitfalls of "software architect" roles.`,
   },
+  {
+    name: "Data Engineering Central Podcast",
+    url: "https://dataengineeringcentral.substack.com/p/the-future-of-engineering-staff-software",
+    about: "talking about the impact of AI on junior engineers and the future of engineering.",
+  },
 ]
 
 exports.data = { permalink: "/podcasts/" }
