@@ -24,6 +24,9 @@ crossPostText:
     Being good at building and being good at shipping are two separate skills. In the short term, they’re actually countervailing: if you have a gift for building, you’re likely to be worse at shipping.
   linkedin: |-
     Being good at building and being good at shipping are two separate skills. In the short term, they’re actually countervailing: if you have a gift for building, you’re likely to be worse at shipping.
+crossPosts:
+  x: "https://x.com/i/status/2133999360786461175"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7539765054091677696/"
 ---
 
 Being good at building and being good at shipping are two separate skills. In the short term, they're actually countervailing: if you have a gift for building, you're likely to be _worse_ at shipping. Ira Glass has a classic quote about this.
