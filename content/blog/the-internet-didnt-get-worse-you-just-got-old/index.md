@@ -10,12 +10,13 @@ popularity:
     points: 62
     comments: 70
     threads: 1
-  score: 202
+  score: 387
   lobsters:
-    urls: []
-    points: 0
-    comments: 0
-    threads: 0
+    urls:
+      - 'https://lobste.rs/s/hhe2zb/internet_didn_t_get_worse_you_just_got_old'
+    points: 15
+    comments: 28
+    threads: 1
   manual: 0
 popular: true
 tags: ["internet"]

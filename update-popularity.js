@@ -332,4 +332,4 @@ if (require.main === module) {
   })
 }
 
-module.exports = { updatePost }
+module.exports = { updatePost, writePopularity }

@@ -126,9 +126,33 @@ const backfillDiscussionUrls = (popularity = {}, content) => {
   return result
 }
 
+// Stored URL lists are authoritative, so backfilling never touches them. A
+// discussion link newly added to the article is a deliberate signal, though,
+// so append it even to an existing (possibly empty) list.
+const addIntroducedDiscussionUrls = (popularity, beforeContent, afterContent) => {
+  if (!popularity) {
+    return popularity
+  }
+  const existing = new Set(
+    extractDiscussionLinks(beforeContent).map(link => link.url)
+  )
+  const result = { ...popularity }
+
+  for (const { platform, url } of extractDiscussionLinks(afterContent)) {
+    const key = popularityKeys[platform]
+    const urls = storedUrls(result, platform)
+    if (existing.has(url) || urls === undefined || urls.includes(url)) {
+      continue
+    }
+    result[key] = { ...result[key], urls: [...urls, url] }
+  }
+  return result
+}
+
 module.exports = {
   platformForUrl,
   extractDiscussionLinks,
   getDiscussionLinks,
   backfillDiscussionUrls,
+  addIntroducedDiscussionUrls,
 }

@@ -7,6 +7,7 @@ const {
   extractDiscussionLinks,
   getDiscussionLinks,
   backfillDiscussionUrls,
+  addIntroducedDiscussionUrls,
 } = require("./discussion-links")
 
 test("extracts all four services in a stable order", () => {
@@ -146,4 +147,25 @@ test("reports malformed frontmatter URLs instead of rendering broken links", () 
   ]) {
     assert.throws(() => getDiscussionLinks({ hackerNews: { urls } }))
   }
+})
+
+test("newly introduced discussion links are added to stored URL lists", () => {
+  const popularity = {
+    hackerNews: { urls: ["https://news.ycombinator.com/item?id=12345"] },
+    lobsters: { points: 0, urls: [] },
+  }
+  const before =
+    "edit: this post got [comments](https://news.ycombinator.com/item?id=12345) on HN."
+  const after =
+    "edit: this post got [comments](https://news.ycombinator.com/item?id=12345) on HN and [Lobsters](https://lobste.rs/s/abc123/example)."
+
+  assert.deepEqual(addIntroducedDiscussionUrls(popularity, before, after), {
+    ...popularity,
+    lobsters: { points: 0, urls: ["https://lobste.rs/s/abc123/example"] },
+  })
+  assert.deepEqual(
+    addIntroducedDiscussionUrls(popularity, after, after),
+    popularity
+  )
+  assert.equal(addIntroducedDiscussionUrls(undefined, before, after), undefined)
 })
