@@ -24,6 +24,9 @@ crossPostText:
     In April last year, Kelsey Piper discovered that OpenAI’s o3 model was surprisingly good at figuring out where a photo was taken from. But her famous detailed “GeoGuessr” prompt did not work any better than naive prompting.
   linkedin: |-
     In April last year, Kelsey Piper discovered that OpenAI’s o3 model was surprisingly good at figuring out where a photo was taken from. Like human “geoguessr” pros, o3 could sometimes take a nondescript photo of a beach and tell you exactly where it is.
+crossPosts:
+  x: "https://x.com/i/status/2134715921675518426"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7540481615920119808/"
 ---
 
 In April last year, Kelsey Piper [discovered](https://x.com/KelseyTuoc/status/1917340813715202540) that OpenAI's o3 model was surprisingly good at figuring out where a photo was taken from. Like human "geoguessr" [pros](https://www.youtube.com/@georainbolt), o3 could sometimes take a nondescript photo of a beach and tell you exactly where it is. Here's the example Kelsey gave:
