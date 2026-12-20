@@ -8,10 +8,10 @@ popularity:
   hackerNews:
     urls:
       - 'https://news.ycombinator.com/item?id=50925606'
-    points: 52
-    comments: 13
+    points: 58
+    comments: 15
     threads: 1
-  score: 78
+  score: 88
   lobsters:
     urls: []
     points: 0
