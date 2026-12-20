@@ -3,6 +3,21 @@ title: The internet didn't get worse, you just got old
 order: 284
 description: 
 date: '2026-12-18'
+popularity:
+  hackerNews:
+    urls:
+      - 'https://news.ycombinator.com/item?id=50962090'
+    points: 62
+    comments: 70
+    threads: 1
+  score: 202
+  lobsters:
+    urls: []
+    points: 0
+    comments: 0
+    threads: 0
+  manual: 0
+popular: true
 tags: ["internet"]
 crossPostText:
   x: |-
@@ -27,6 +42,10 @@ If you truly miss the old internet, it still exists. Places like [4chan](https:/
 I struggle to understand people who say that the internet used to be far better gatekept, or had more niche nerdy spaces, or is now dominated by algorithmic feeds. If you want to spend your time in niche spaces without feeds, there are plenty of ways to do it: Discord, small subreddits, Bluesky, and so on. It has never been more easy to discover small communities than it is today. True, I spend much less of my time doing that now than I did as a teenager, but that's not because the barriers are higher. It's because I'm less interested in keeping up-to-date with a niche subculture than I used to be. I have other things going on in my life!
 
 I don't want to dismiss people's emotional reaction to the xkcd [comic](https://xkcd.com/3338/). I felt the same reaction. But I think it's a big mistake to spend too much time lamenting "what we lost". There were lots of things about that era of the internet that we have correctly left behind. What most people miss is not the old internet, but the experience of being a teenager and experiencing everything for the first time: meeting new friends or romantic partners, encountering new ideas and subcultures, and so on. Unfortunately, you can only do things for the first time once. To recapture that feeling, you must cultivate a childlike sense of wonder in your heart, not build the right kind of PGP-signed, cryptographically-trusted social platform.
+
+
+edit: this post got a bunch of [comments](https://news.ycombinator.com/item?id=50962090) on Hacker News. The [top comment](https://news.ycombinator.com/item?id=50971743) describes their experience interacting with a current niche community online, says it was great, then says my post is completely wrong - somewhat puzzling, since "niche communities still exist today" is my main point! Other [commenters](https://news.ycombinator.com/item?id=50970198) [say](https://news.ycombinator.com/item?id=50962950) that the culture has indeed gotten worse. Maybe, but I'd ascribe this to new supermassive communities emerging with their own terrible cultures. You can opt out of those. One [commenter](https://news.ycombinator.com/item?id=50963100) notes that 4chan has become unusable (fair enough, I don't go there regularly so I don't know).
+
 
 [^1]: For instance, you could heavily customize your MySpace page, including choosing a song that would play for all visitors.
 
