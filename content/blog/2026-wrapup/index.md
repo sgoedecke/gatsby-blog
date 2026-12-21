@@ -9,6 +9,9 @@ crossPostText:
     2026 was another great year for the blog. I published 121 posts, 47 of which were quite popular, and had about 1.5 million unique visitors. I tried to avoid writing too much about AI and mostly failed.
   linkedin: |-
     2026 was another great year for the blog. I published 121 posts, 47 of which were quite popular, and had about 1.5 million unique visitors. I tried to avoid writing too much about AI and mostly failed.
+crossPosts:
+  x: "https://x.com/i/status/2135161984106512387"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7540927676908322816/"
 ---
 
 In 2026, I published 121 posts, 47 of which were popular on [Hacker News](https://news.ycombinator.com/) or similar aggregators. I had a relatively quiet first half of the year, with about six posts a month, but posted about twice as often in the second half. Traffic was up about thirty percent from [last year](/2025-wrapup/) - about 1.5 million unique visitors over the year - though the peaks were still the same (makes sense, since traffic peaks are dominated by how busy Hacker News is).
