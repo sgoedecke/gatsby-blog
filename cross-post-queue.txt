@@ -5,7 +5,6 @@
 # Run `npm run refill-queue` in scripts/cross-post to append unshared posts.
 
 # Popular
-after-the-ai-bubble # 2025-03-08 — What's next after the AI bubble bursts?
 you-have-to-beat-the-models-at-something # 2026-08-30 — You have to beat the models at something
 impro # 2026-07-19 — Impro is a handbook for running a cult
 the-left-wing-case-for-ai # 2026-05-10 — The left-wing case for AI

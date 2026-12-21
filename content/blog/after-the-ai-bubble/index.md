@@ -24,6 +24,9 @@ crossPostText:
     In the mid-1800s, America went mad for rail. Over thirty thousand miles of rail were built in a five year period. In 1873, the bubble burst. What’s next after the AI bubble bursts?
   linkedin: |-
     In the mid-1800s, America went mad for rail. Over thirty thousand miles of rail were built in a five year period. This was all largely funded by a frenzy of consumer investment in railway companies, which were considered a safe and lucrative bet. In 1873, the bubble burst. Thousands of Americans lost their savings, and about one-third of railroad companies went bankrupt. But the rail lines didn’t disappear.
+crossPosts:
+  x: "https://x.com/i/status/2135134591073780131"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7540900283779018752/"
 ---
 
 In the mid-1800s, America went mad for rail. Over thirty thousand miles of rail were built in a five year period. This was all largely funded by a frenzy of consumer investment in railway companies, which were considered a safe and lucrative bet. In 1873, the bubble burst. Thousands of Americans lost their savings, and about one-third of railroad companies went bankrupt. But the rail lines didn't disappear. They were bought up on the cheap by the railroad companies that did survive, and over the next hundred years they carried a lot of trains.
