@@ -5,7 +5,7 @@ so instead: for a HTTP GET, you must pass a pair of X-Nonce and X-Nonce-Hash hea
 basically bitcoin PoW 
 really only punishes servers that are making millions of arbitrary requests
 how to get initial client penetration? would a browser extension work?
-
+obvious idea - who has tried it?
 
 
 ---
