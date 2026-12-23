@@ -30,6 +30,9 @@ crossPostText:
     3. Improv — improvisational comedy — is thus not just the skeleton key for learning to act, but for unlocking a more authentically human way of life
 
     This take doesn’t sound particularly original, but references to Impro pop up in all kinds of places: in influential tech blogs, as part of the initial process of onboarding for Palantir, and on the reading list of multiple big-tech founders.
+crossPosts:
+  x: "https://x.com/i/status/2135827318509641799"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7541593011684614144/"
 ---
 
 Here's the big idea in Keith Johnstone's book [_Impro_](https://en.wikipedia.org/wiki/Impro:_Improvisation_and_the_Theatre):
