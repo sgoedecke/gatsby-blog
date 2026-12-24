@@ -80,7 +80,7 @@ I think it's pretty obvious that this year, like last year, was the year of AI. 
 
 I tried to avoid writing about AI in every post - even making a rule for myself to have every second post be about other topics - and I mostly failed. Over half my posts this year had the "ai" tag.
 
-Still, the day-to-day of many software engineering jobs is still dominated by the normal challenges of getting by in a large organization: [managing your emotions](/you-should-never-be-angry-at-work/), [giving and recieving credit](/giving-and-taking-credit/), and [playing politics](/playing-politics/). In my experience, most writers have a handful of big ideas that they keep coming back to from different angles. My big ideas go something like this:
+However, he day-to-day of many software engineering jobs is still dominated by the normal challenges of getting by in a large organization: [managing your emotions](/you-should-never-be-angry-at-work/), [giving and receive credit](/giving-and-taking-credit/), and [playing politics](/playing-politics/). In my experience, most writers have a handful of big ideas that they keep coming back to from different angles. My big ideas go something like this:
 
 1. Being a good software engineer requires managing your emotions effectively
 2. Software companies operate in strange and illegible ways, but can be understood with effort
