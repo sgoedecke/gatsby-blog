@@ -25,6 +25,9 @@ crossPostText:
     In general, you should be suspicious of engineers who are trying to give you advice. Even during ordinary times, this industry is so wide and changes so quickly that nobody really knows anything for sure. And we are not in ordinary times.
   linkedin: |-
     In general, you should be suspicious of engineers who are trying to give you advice. Even during ordinary times, this industry is so wide and changes so quickly that nobody really knows anything for sure. And we are not in ordinary times. The advent of LLMs and AI agents is the largest change to software engineering in my professional lifetime, and possibly the largest change ever.
+crossPosts:
+  x: "https://x.com/i/status/2136550216639647896"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7542315910003482624/"
 ---
 
 In general, you should be suspicious of engineers who are trying to give you advice. Even during ordinary times, this industry is so wide and changes so quickly that [nobody really knows](/confidence) anything for sure. And we are not in ordinary times. The advent of LLMs and AI agents is the largest change to software engineering in my professional lifetime, and possibly the largest change ever. That said, here's my advice:
