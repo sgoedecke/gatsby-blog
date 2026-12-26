@@ -6,7 +6,7 @@ date: '2026-12-27'
 tags: ["ai", "tech companies"]
 crossPostText:
   x: |-
-    As a manager in a tech company, you must be wondering if it’s time yet. Can we roll out the software factories and get rid of all the expensive software engineers?
+    As a manager in a tech company, you must be wondering whether it's time yet to get rid of all the expensive engineers. It is not yet time. We are still living in the age of centaurs.
   linkedin: |-
     As a manager in a tech company, you must be wondering if it’s time yet. Can we roll out the software factories and get rid of all the expensive software engineers? As an engineer myself, I admit that I’m biased, but the answer is no. It is not yet time to replace human engineers with LLMs.
 
