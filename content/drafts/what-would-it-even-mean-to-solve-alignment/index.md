@@ -21,6 +21,10 @@ There's a more fundamental problem. Even if we could fully understand a model, w
 
 What about [proof-based](https://arxiv.org/abs/2405.06624) approaches to alignment? It's possible in theory to prove that infinite systems obey certain restrictions[^3]. Could we prove that a model will always be safe? No, for the same reason you can't prove that a rock is safe. Because there are infinite ways to go wrong, any such proof would require formalizing the entire space of possible world-states in advance[^4]. In other words, you can only solve alignment if you're able to predict the future (at which point I suppose it's trivial)[^5].
 
+What about objective-based approaches to alignment? This was the mainstream idea pre-LLMs, when people thought that powerful AI would work like a chess engine, relentlessly optimizing a single objective function. If you could write the right kind of objective function, you would get an aligned AI. Unfortunately, LLMs don't work like this. They're trained against an array of millions of different objectives: predict the next token in _War and Peace_, predict the next token in this codebase, make this RLHF worker happy, satisfy the automated grader in this math problem, appease the LLM grader in this other domain, and so on. The resulting "objective function" is a complete mess[^6].
+
+[could you make all your training friendly? impossible to distinguish an "learned to act friendly" AI from a friendly AI, I suppose, though i don't see why such an AI would ever not act friendly in real life]
+
 
 [todo - obviously the EY objection would be 'well, models have objectives, you can simply understand the objective' - even LLMs have massively complex and weird objectives. the point is to make a model whose objective is safe, not a model that could never accidentally do something bad (e.g. the rock)]
 
@@ -33,3 +37,5 @@ What about [proof-based](https://arxiv.org/abs/2405.06624) approaches to alignme
 [^4]: The difficult part of this is "world-state", not "infinite". I've seen some people say that a sufficiently godlike AI could do this - ok, but then we're back to the first problem, which is that we can't trust _that_ AI to be aligned.
 
 [^5]: I've tried to keep this post as short as possible. I wrote a [longer post](/alignment-is-impossible/) about this where I talked about specific mechanistic interpretability techniques and the nature of LLMs, but I think that obscured the fundamental philosophical problems I have with the idea.
+
+[^6]: This is also true of humans.

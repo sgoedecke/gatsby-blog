@@ -1,3 +1,11 @@
+managers, here's why you should still hire human engineers
+
+---
+
+normalization of deviants
+
+---
+
 proof-of-work system for web traffic
 to prevent LLM-driven bot spam traffic, which is currently taking a big % of internet traffic
 ideally you'd charge a fraction of a cent but the logistics are not possible
