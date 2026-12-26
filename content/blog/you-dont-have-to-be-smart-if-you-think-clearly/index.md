@@ -28,6 +28,9 @@ crossPostText:
     This is a common pitfall for smart engineers. Accustomed to being able to immediately intuit the solution, the first time they run into a problem they can’t do this to is a disaster. It doesn’t even have to be a hard problem, just a problem where for whatever reason they don’t see the trick right away.
 
     The difference between a “smart” engineer and a “strong” engineer is how they react to problems that aren’t solved instantly.
+crossPosts:
+  x: "https://x.com/i/status/2136897886558232782"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7542663579783614464/"
 ---
 
 When you're on fire, problems are transparent: they're solved simply by the act of looking at them. Even complicated layers of multiple problems can simply be glanced through like stacked panes of glass. But nobody can work that way all the time.
