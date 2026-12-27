@@ -3,6 +3,21 @@ title: Managers, here's why you should still hire human engineers
 description: 
 order: 286
 date: '2026-12-27'
+popularity:
+  hackerNews:
+    urls:
+      - 'https://news.ycombinator.com/item?id=51073219'
+    points: 59
+    comments: 66
+    threads: 1
+  score: 191
+  lobsters:
+    urls: []
+    points: 0
+    comments: 0
+    threads: 0
+  manual: 0
+popular: true
 tags: ["ai", "tech companies"]
 crossPostText:
   x: |-
@@ -34,6 +49,9 @@ I appreciate that most of this boils down to "just trust me". I know all of this
 4. Demos don't have to be maintained over time
 
 If you don't trust me, trust the companies that are the most AI-pilled: the big labs themselves. They know all of this already. Despite having access to models months ahead[^6] of the public, and using truly massive [agentic swarms](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) for their work, both [Anthropic](https://www.anthropic.com/careers/jobs?team=4002061008) and [OpenAI](https://openai.com/careers/search/?c=e1e973fe-6f0a-475f-9361-a9b6c095d869%2Cf002fe09-4cec-46b0-8add-8bf9ff438a62%2Cab2b9da4-24a4-47df-8bed-1ed5a39c7036%2C29457f80-62c5-4420-b64b-53037e8dc25e%2C97c2487e-7ec1-446a-a664-58e7c12fb0e9%2Cc3baafc9-fb8c-4585-b723-baa82c0180a3) are still aggressively hiring human engineers. We are not yet in the age where LLMs can cleanly replace us. Instead, we are in the [centaur age](/softwares-centaur-age-may-last-decades/), where human-LLM pairings are far more effective than either by themselves. Hire accordingly.
+
+
+edit: this post got some [comments](https://news.ycombinator.com/item?id=51073219) on Hacker News. Commenters offer their own ideas for the remaining moats, like [context](https://news.ycombinator.com/item?id=51073456) and [pushback](https://news.ycombinator.com/item?id=51073615). Other commenters [point out](https://news.ycombinator.com/item?id=51073758) that AI might still mean you can have fewer engineers - probably true, my post doesn't argue one way or the other on that. Finally, [some](https://news.ycombinator.com/item?id=51073967) [commenters](https://news.ycombinator.com/item?id=51073565) argue that it's easier to lay off managers, which I think is strictly wrong: the (only?) point of managers is to be accountable, which LLMs inherently can't do. Managers will be laid off _after_ engineers, once there's nobody left to manage.
 
 
 [^1]: Though I hope my [track record](/tags/tech%20companies/) of blogging proves that I have some sense of what motivates non-engineers as well.
