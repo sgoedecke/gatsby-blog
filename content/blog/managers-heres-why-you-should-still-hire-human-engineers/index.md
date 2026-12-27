@@ -11,6 +11,9 @@ crossPostText:
     As a manager in a tech company, you must be wondering if it’s time yet. Can we roll out the software factories and get rid of all the expensive software engineers? As an engineer myself, I admit that I’m biased, but the answer is no. It is not yet time to replace human engineers with LLMs.
 
     The first reason is that LLMs just aren’t good enough. This is a bit surprising — in a world where LLMs can prove the Riemann Hypothesis, why can’t they replace a senior software engineer? — but nonetheless true.
+crossPosts:
+  x: "https://x.com/i/status/2137076018514903163"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7542841712038166528/"
 ---
 
 As a manager in a tech company, you must be wondering if it's time yet. Can you roll out the software factories and get rid of all your expensive software engineers? As an engineer myself, I admit that I'm biased[^1], but the answer is no. It is not yet time to replace human engineers with LLMs.
