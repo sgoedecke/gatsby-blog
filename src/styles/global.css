@@ -533,3 +533,59 @@ h6:hover .heading-anchor svg,
 .heading-anchor:focus svg {
   visibility: visible;
 }
+
+/* All-posts page */
+.archive-title {
+  margin-bottom: 0.875rem;
+}
+
+.archive-year h3 {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.5rem;
+}
+
+.archive-count {
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 0.85rem;
+  font-weight: 400;
+  margin-left: 0.6rem;
+}
+
+.archive-month h4 {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.archive-list {
+  list-style: none;
+  margin: 0;
+}
+
+.archive-list > li {
+  line-height: 1.45;
+  margin: 0;
+  padding: 0.2rem 0;
+}
+
+.archive-list > li > a {
+  box-shadow: none;
+}
+
+.archive-list > li > a:hover,
+.archive-list > li > a:focus {
+  box-shadow: 0 1px 0 0 currentColor;
+}
+
+/* Match the line height so icons don't stretch the row. */
+.archive-list .discussion-links {
+  height: 1.45rem;
+  vertical-align: top;
+}
+
+@media (prefers-color-scheme: dark) {
+  .archive-count {
+    color: rgba(255, 255, 255, 0.7);
+  }
+}

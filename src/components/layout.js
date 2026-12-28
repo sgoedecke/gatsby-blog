@@ -25,7 +25,7 @@ const SPECULATION_RULES = `<script type="speculationrules">
 // The page shell shared by every page. `title` and `description` fill the
 // <head>; `headerMeta` sits beside the site title (used for post dates/tags).
 const Layout = (
-  { url, title, description, headerMeta, className, scripts = [] },
+  { url, title, description, headerMeta, className, scripts = [], search = true },
   children
 ) => {
   const metaDescription = description || site.description
@@ -79,7 +79,7 @@ ${mirror && MirrorBanner(mainSiteUrl)}<div class="${["site", className].filter(B
       : html`<h3 class="site-title-small">${homeLink}</h3>`
   }${headerMeta && html`<div class="post-header-meta">${headerMeta}</div>`}</header>
 <main>${raw(children)}</main>
-${SearchBox()}
+${search && SearchBox()}
 </div>
 </body>
 </html>
