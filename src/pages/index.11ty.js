@@ -21,7 +21,7 @@ exports.render = ({ page, collections }) => {
 <hr style="margin-bottom:1.75rem"/>
 <section><h2>popular</h2>${popularPosts.map(
       post => html`<article><h3><a style="box-shadow:none" href="${post.url}">${post.data.title}</a></h3></article>`
-    )}<p style="margin-top:0.875rem;text-align:right"><a style="box-shadow:none" href="/popular">View all popular&nbsp;→</a></p></section>
+    )}<p style="margin-top:0.875rem;text-align:right"><a style="box-shadow:none" href="/popular">View all popular posts&nbsp;→</a></p></section>
 <hr style="margin-bottom:1.75rem"/>
 <section><h2>recent</h2>${recentPosts.map(
       post => html`<article><header><h3 style="margin-bottom:0.4375rem"><a style="box-shadow:none" href="${post.url}">${post.data.title || post.url}</a></h3></header>${PostMeta(post)}</article>`
