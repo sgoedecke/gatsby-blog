@@ -26,6 +26,9 @@ crossPostText:
     We are currently living in the age of centaurs (2022-20??). Right now, human engineers paired with AI coding systems are more effective than either by themselves. For future generations of software engineers — human or otherwise — this will be the most significant fact about the current period.
 
     As in chess’s own centaur age, people are always ready to claim that the centaur age is over and the age of AI supremacy has begun. But the age of centaurs in chess lasted about twenty years, and previous centaur ages have lasted far longer.
+crossPosts:
+  x: "https://x.com/i/status/2138020340961886344"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7543786034111897600/"
 ---
 
 We are currently living in the age of centaurs (2022-20??). Right now, human engineers paired with AI coding systems are more effective than either by themselves. For future generations of software engineers - human or otherwise - this will be the most significant fact about the current period.
