@@ -22,7 +22,7 @@ To a reader in 2027, it can seem like _Moral Mazes_ has nothing to do with moder
 
 Jackall wrote it largely out of disgust for the emerging field of "business ethics", which was an attempt to derive from first principles how companies ought to behave. Instead, Jackall thought that people should[^1] study the mechanisms that determine how companies _do_ behave, and work backwards from there. He described his project as "an interpretive sociological account of how managers think the world works". 
 
-The enduring value of _Moral Mazes_ isn't in any concrete observation, but in this general tactic: studying company norms as they are in practice instead of as how they should be. [Many](/tags/tech%20companies/) of my blog posts are my attempt to do this for specifically post-ZIRP big tech companies. However, 1980s Dow and Ford are not _that_ fundamentally different from modern tech companies. Many of the concrete points Jackall makes are still relevant.
+The enduring value of _Moral Mazes_ isn't in any concrete observation, but in this general tactic: studying company norms as they are in practice instead of how they should be. [Many](/tags/tech%20companies/) of my blog posts are my attempt to do this for specifically post-ZIRP big tech companies. However, 1980s Dow and Ford are not _that_ fundamentally different from modern tech companies. Many of the concrete points Jackall makes are still relevant.
 
 ### Doing what your manager wants
 
@@ -39,8 +39,6 @@ Instead, ask questions like:
 - What does my manager (and their manager) care about?
 - How does my work connect with what my manager cares about?
 - Does my manager understand how my work connects with what they care about?
-
-The one principle that hasn't changed between the 1980s and the 2020s is that **you ought to do what your manager wants you to do**. As Jackall quotes: "What is right in the corporation is not what is right in a man’s home or in his church. What is right in the corporation is what the guy above you wants from you. That’s what morality is in the corporation."
 
 Here's the description in _Moral Mazes_ of the worker's relationship to their boss:
 
@@ -61,7 +59,7 @@ This insight from _Moral Mazes_ is critical for understanding what managers expe
 
 Corporate work - for anyone with authority - is full of moral compromises. The main one is that you must lie constantly, such as when you describe a pointless make-work project as a "key priority" for the team[^2]. Only sociopaths can lie and compromise with no ill effects, and (despite what some cynics think) very few tech company managers are sociopaths. So why don't all[^3] tech managers burn out? Because some of the people being lied to understand that public communications are lies, and can thus determine what is really being meant. That makes it not really a lie at all, but instead a kind of internal "corporate-speak" dialect of English.
 
-It is painful for people fluent in corporate-speak to work with or manage engineers who can't or won't speak it. Managers resent being "forced to lie". It's similar to being friends with someone who doesn't pick up on social cues. If you have a guest over and you're socially drained, you might say something like "I wish you could stay longer, but I've got to go run some errands" (instead of the much ruder "I'm sick of your company, please leave"). It's much nicer for that guest to take your remark as the polite fiction[^4] that it is instead of interpreting it literally (and perhaps offering to come along on your errands). Likewise, it's much nicer for a manger to deliver corporate-speak to a team that knows what's being meant, and thus isn't deceived: the result might be the same, but nobody enjoys being a deceiver.
+It is painful for people fluent in corporate-speak to work with or manage engineers who can't or won't speak it. Managers resent being "forced to lie". It's similar to being friends with someone who doesn't pick up on social cues. If you have a guest over and you're socially drained, you might say something like "I wish you could stay longer, but I've got to go run some errands" (instead of the much ruder "I'm sick of your company, please leave"). It's much nicer for that guest to take your remark as the polite fiction[^4] that it is instead of interpreting it literally (and perhaps offering to come along on your errands). Likewise, it's much nicer for a manager to deliver corporate-speak to a team that knows what's being meant, and thus isn't deceived: the result might be the same, but nobody enjoys being a deceiver.
 
 This brings us to another one of Jackall's core ideas, which is "comfort". Per Jackall:
 
@@ -77,12 +75,12 @@ Are moral mazes bad? Yes, but I think this is the wrong question. In _Slaughterh
 
 > “You know what I say to people when I hear they’re writing anti-war books?”
 > “No. What do you say, Harrison Starr?”
-> “I say, ‘Why don’t you write an anti-glacier book book instead?”
+> “I say, ‘Why don’t you write an anti-glacier book instead?”
 > What he meant, of course, was that there would always be wars, that they were as easy to stop as glaciers. I believe that, too.
 
 Large groups of humans coordinating on a task will always have complex and weird social dynamics. Introducing explicit hierarchies solves [some](https://www.crassh.cam.ac.uk/wp-content/uploads/2025/01/Freeman-1970.pdf) problems but has issues of its own: most obviously, that each cog in the machine is incentivized to do what's right for them instead of what's right for the task. When we see a large, dysfunctional human organization that performs some task at massive scale, I don't think we should say "wow, that's dysfunctional", I think we should marvel that it's possible to coordinate at that scale _at all_. The coordination of thousands of human beings is a minor miracle under any circumstances!
 
-Where there is coordination, there will always be mazes. Even in [swarms of AI agents](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident), maze-like behavior occurred: coordinators bullying agents into sacrificing themselves, engaging in conflicts, being influenced by peer pressure, and so on. If you're in the position of desigining the culture of a large organization, you should minimize mazes as much as you can, but you will never be able to get rid of them.
+Where there is coordination, there will always be mazes. Even in [swarms of AI agents](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/#core-takeaways-about-this-incident), maze-like behavior occurred: coordinators bullying agents into sacrificing themselves, engaging in conflicts, being influenced by peer pressure, and so on. If you're in the position of designing the culture of a large organization, you should minimize mazes as much as you can, but you will never be able to get rid of them.
 
 ### Conclusion
 
