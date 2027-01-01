@@ -3,6 +3,7 @@ title: Moral mazes in big tech companies
 description: 
 order: 287
 date: '2027-01-01'
+tags: ["tech companies", "book reports"]
 crossPostText:
   x: |-
     Robert Jackall’s book Moral Mazes is an attempt to describe how large companies actually work: the incentives and dynamics that cause managers to act, and the psychological effect that has on the people who work for those companies.

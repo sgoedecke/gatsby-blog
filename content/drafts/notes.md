@@ -1,3 +1,17 @@
+ I think there are obvious reasons to be pessimistic, but I've written about some reasons to be optimistic:
+
+https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/
+https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/
+https://www.seangoedecke.com/software-bugs-are-socially-constructed/
+https://www.seangoedecke.com/human-ai-partnerships-are-for-alignment-not-capability/
+https://www.seangoedecke.com/advice-to-a-beginning-software-engineer/
+https://www.seangoedecke.com/softwares-centaur-age-may-last-decades/
+https://www.seangoedecke.com/llms-reward-expertise/
+
+Overall I think hand-written code is indeed going away, but having technical people drive the coding agents is going to be useful for the foreseeable future. The better you are at something, the more you can squeeze out of a LLM - there's a reason we're seeing the most impressive LLM game demos from people who made games by hand before LLMs came along.
+
+---
+
 https://t.co/oX8n42Z3BN
 
 asks a really interesting question and does not answer it (choosing instead to focus on why corporations love LLMs, which is obvious)!
