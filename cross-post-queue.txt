@@ -5,7 +5,6 @@
 # Run `npm run refill-queue` in scripts/cross-post to append unshared posts.
 
 # Popular
-ai-and-informal-science # 2025-10-18 — We are in the "gentleman scientist" era of AI research
 
 # Other unshared posts (newest first)
 ai-cyberattacks-will-be-good-for-software-engineers # 2026-12-13 — AI cyberattacks will be good for software engineers [already on x]
