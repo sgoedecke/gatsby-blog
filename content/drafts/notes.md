@@ -1,6 +1,53 @@
-managers, here's why you should still hire human engineers
+https://t.co/oX8n42Z3BN
+
+asks a really interesting question and does not answer it (choosing instead to focus on why corporations love LLMs, which is obvious)!
+
+why are so many software engineers cheering on software that is likely to make them obsolete?
+
+1. in the short term, the potential to build things is obvious, and they want to build things
+2. they don't share a sense of themselves as a labor class, for a bunch of reasons (excellent labor market for many years until recently, high pay, obvious skill differences)
+3. they don't believe AI is going to take their jobs soon - are most exposed to its rough edges as well as its successes
+4. they have a sense (conscious or unconscious) that the point of software is to make things more efficient via automation, and so automating the process of writing software is just natural - after all, the idea that a team should pick C++ instead of Ruby on Rails _because C++ would mean more work and more engineers_ is completely antithetical to the software engineering mindset - the whole point is to get out of the way as quickly as possible!
+
+are they duped by capital? are they acting outside of their best interests? maybe and yes, but is that a bad thing? it's good for software engineers to not resist the forces that they've been exerting on the world for decades! noble, even!
+
 
 ---
+
+moral mazes is the skeleton key to understanding work - but not because of its specific points, which are tied to "traditional" US corporations and factory-owners. It's because of its anthropological mindset applied to work: the meta-approach of asking 'what are all these people incentivized to do, who benefits from X, what organizational pressures are forcing people against Y', and most importantly internalizing the fact that people who work in these environments develop a finely-honed sense of what is in their best interests w.r.t. the org (engineers often lack this)
+
+why I disagree with the classic venkatesh rao moral mazes - you don't have groups that develop maze behavior, every group has maze behavior, the one in the book is just the 80s-corporate-america version, which matches some modern companies more or less
+
+---
+gta6 - never compromising the open world fun for the story, to the story's detriment
+not as good storywise as rdr2 bc of different priorities
+nothing to say politically (compared to rdr2's extensive indian subplot) except "everyone in charge is corrupt, grab what you can" - i mean the resolution of the plot is "mcs blackmail someone with the epstein files, which remain secret"! probably an attempt to avoid alienating any audience segments (don't mention covid, don't mention trump)
+the plot about crypto/metaverse was interesting as a snapshot of what was topical years ago. some shoehorned AI/slop references too
+some people thought it was bad that they did a robbery spree at the end of ch2 but I think it's fine; the characters are fundamentally not good people, jason is effectively a amos-from-the-expanse type who outsources his moral reasoning and lucia has 100% embraced the 'fuck it, you need to scam and cheat to win'
+the mlm plot - they uncover the crack ring and keep the MLM going (with less - not no - crack)! it's so cynical
+the world itself as well is a kind of punched-up version of America. violence is far more normalized. the kenton shark quest - a guy can just fuckin die and the other two are chill about it by the end of the trip. this is just a GTA thing but you have to bear it in mind when you're assessing jason's 'normality'
+this game leans into normal/wholesome/real a lot, which is somewhat of an awkward fit with the lurid nature of the world; J&L have a genuinely touching moment and then you shoot a security guard in the knee and he gasps and chokes as he rolls around on the floor. robberies feel less 'gamey' which I think is why people are upset about the robbery spree - it feels like you're pistol-whipping and threatening real people, which make J&L less sympathetic
+i was surprised at the game's lack of cohesion. characters appear for an act and never return all the time, or return in ways that are completely non-material (mattia, e.g.)
+shocked that Raul did not betray them. in fact why wouldn't he? I thought the whole Kordell heist was going to reveal that Raul actually betrayed Kordell instead of vice-versa, etc, but it just kind of didn't go anywhere
+J&L are stupid, plot-wise - they routinely trust people they shouldn't and don't make good backup plans (all your money in buckme, really?) But I think Tommy is supposed to be the reason for this (otherwise they could just fuck off to Mexico). They need someone with clout and there's ~1 game in town unfortunately. 
+
+https://x.com/squarednation_/status/2138532026298884166?wN=ghm45I4VmHDKnsVC2ZU&s=20
+
+--
+
+shorten the lag from invention to impact - satya
+koestler's water-locks analogy in darkness at noon
+
+--
+
+are engineers accountable?
+
+I increasingly think that worries about "accountability" is a standin for capabilities that aren't quite there. As far as customers are concerned, there will always be someone accountable (up to and including the CEO). As far as managers are concerned... I kind of think most middle managers don't consider most of their engineers accountable anyway! If stuff goes very badly wrong the manager themselves is going to suffer, so they're accountable (despite not really having a lot of control, which is why the role of line manager is not very pleasant).
+
+
+---
+
+
 
 normalization of deviants
 
