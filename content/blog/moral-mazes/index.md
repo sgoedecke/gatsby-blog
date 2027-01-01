@@ -10,6 +10,9 @@ crossPostText:
     Robert Jackall’s book Moral Mazes is an attempt to describe how large companies actually work: the incentives and dynamics that cause managers to act, and the psychological effect that has on the people who work for those companies.
 
     That should sound familiar to readers of this blog. There’s a reason for that! Moral Mazes is, by far, the book that has had the most influence on my public writing.
+crossPosts:
+  x: "https://x.com/i/status/2138825746064036208"
+  linkedin: "https://www.linkedin.com/feed/update/urn:li:share:7544591438567759872/"
 ---
 
 Robert Jackall's book _Moral Mazes_ is an attempt to describe how large companies actually work: the incentives and dynamics that cause managers to act, and the psychological effect that has on the people who work for those companies.
