@@ -6,11 +6,9 @@ date: '2027-01-02'
 tags: ["ai"]
 crossPostText:
   x: |-
-    In 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all.
+    It’s easy to be pessimistic about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.
   linkedin: |-
     In 2018, my job was typing out code. In 2026, I don’t know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all. It’s easy to be pessimistic about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.
-
-    First, when we look at AI that has become genuinely superhuman in other domains like chess, there’s still typically a few decades where human-AI partnerships are stronger than AIs by themselves.
 ---
 
 In 2018, my job was typing out code. In 2026, I don't know if I wrote more than a few hundred lines of code by hand. By 2030, there may not be any reason for tech companies to pay me at all. It's easy to be [pessimistic](/will-my-job-still-exist/) about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.
