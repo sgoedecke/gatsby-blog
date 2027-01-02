@@ -27,12 +27,6 @@ are they duped by capital? are they acting outside of their best interests? mayb
 
 
 ---
-
-moral mazes is the skeleton key to understanding work - but not because of its specific points, which are tied to "traditional" US corporations and factory-owners. It's because of its anthropological mindset applied to work: the meta-approach of asking 'what are all these people incentivized to do, who benefits from X, what organizational pressures are forcing people against Y', and most importantly internalizing the fact that people who work in these environments develop a finely-honed sense of what is in their best interests w.r.t. the org (engineers often lack this)
-
-why I disagree with the classic venkatesh rao moral mazes - you don't have groups that develop maze behavior, every group has maze behavior, the one in the book is just the 80s-corporate-america version, which matches some modern companies more or less
-
----
 gta6 - never compromising the open world fun for the story, to the story's detriment
 not as good storywise as rdr2 bc of different priorities
 nothing to say politically (compared to rdr2's extensive indian subplot) except "everyone in charge is corrupt, grab what you can" - i mean the resolution of the plot is "mcs blackmail someone with the epstein files, which remain secret"! probably an attempt to avoid alienating any audience segments (don't mention covid, don't mention trump)
