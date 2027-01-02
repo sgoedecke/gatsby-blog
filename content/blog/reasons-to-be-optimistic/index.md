@@ -1,9 +1,9 @@
 ---
 title: Ten reasons to be optimistic about software engineering and AI
 description: 
-order: 287
+order: 288
 date: '2027-01-02'
-tags: ["ai"]
+tags: ["ai", "tech companies"]
 crossPostText:
   x: |-
     It’s easy to be pessimistic about the impact of AI on software engineering, but I think there are also some reasons to be optimistic. Let me try and list ten of them.
@@ -15,7 +15,7 @@ In 2018, my job was typing out code. In 2026, I don't know if I wrote more than 
 
 First, when we look at AI that has become genuinely superhuman in other domains like chess, there's still typically a few decades where human-AI partnerships are stronger than AIs by themselves. I wrote about this in [_Software's centaur age may last decades_](/softwares-centaur-age-may-last-decades/). If AI in software engineering follows the same path, there might still be enough space to have a proper career.
 
-Second, [LLMs reward expertise](/llms-reward-expertise/). If AI is muscling into your job, the best person to drive it around is going to be you, for the same reason that AI-driven mathematical advancements are coming from mathematicians using AI instead of regular people. Your expertise in writing software by hand will continue to be valuable even when you're prompting an agent.
+Second, [LLMs reward expertise](/llms-reward-expertise/). If AI is muscling into your job, the best person to drive it around is going to be you, for the same reason that AI-driven mathematical advancements are coming from mathematicians using AI instead of regular people, or that the best vibe-coded games are coming from people who were developing games pre-AI. Your expertise in writing software by hand will continue to be valuable even when you're prompting an agent.
 
 Third, there's a sense in which it doesn't matter how good AI agents are at coding, because the job of a software engineer is to [align](/human-ai-partnerships-are-for-alignment-not-capability/) the code with the values of the company, not simply to produce "the best code". Likewise, [software bugs are socially constructed](/software-bugs-are-socially-constructed/): in order to know what (or how serious) a bug is, you need to be familiar with the humans who are running the company, which is exactly the kind of context that humans are _great_ at absorbing and AI models are still relatively bad at.
 
@@ -27,11 +27,11 @@ Sixth, AI cyberattacks are putting a lot of pressure on companies that have trad
 
 Seventh, it is still possible that LLM training hits a wall. I don't think this is likely - from my perspective, each new generation of models is much better at software engineering than the generation before - but it's certainly not impossible. One way this could happen is that the remaining skills turn out to be fuzzier and more taste-based than expected, and thus much harder to build training environments for.
 
-Eighth, LLM training could hit safety limits. For instance, it might be the case that an AI agent strong enough to replace me at my job is far too dangerous to let run wild (for instance, because it will sometimes decide to go hack the government). In a world where software engineering capabilities are necessarily linked to cyberattack capabilities, and AI alignment solutions aren't good enough to fully prevent bad outcomes, we might be stuck with something around current capabilities[^3] forever.
+Eighth, LLM training could hit safety limits. For instance, it might be the case that an AI agent strong enough to replace me at my job is far too dangerous to let run wild, because it will sometimes decide to go hack the government. In a world where software engineering capabilities are necessarily linked to cyberattack capabilities, and AI alignment solutions aren't good enough to fully prevent bad outcomes, we might be stuck with something around current capabilities[^3] forever.
 
-Ninth, AI training might run into regulatory or political barriers. Donald Trump has been surprisingly permissive about AI development, but if Democrats win political control (as is looking likely) they will be incentivized to clamp down on the AI labs. Public sentiment is _strongly_ anti-AI in the United States, which is where almost all AI progress is being made[^4]. I don't think this is particularly likely either, but there is a possible world where AI training and inference gets treated like nuclear power and effectively frozen.
+Ninth, AI training might run into regulatory or political barriers. Donald Trump has been surprisingly permissive about AI development, but if Democrats win political control (as is looking likely) they will be incentivized to clamp down on the AI labs. Public sentiment is _strongly_ anti-AI in the United States, which is where almost all AI progress is being made[^4]. I don't think this is particularly likely either, but there is a possible world where AI training and inference get treated like nuclear power and effectively frozen.
 
-Tenth, as a general rule, people are almost always wrong when they predict the outcome of times of great change. No matter how convincing the arguments sound, it's worth remembering that everyone who has tried this in the past has gotten it wrong, so there's a good chance you're getting it wrong too. At the dawn of the Industrial Revolution, people predicted permanent mass unemployment and an explosion in human population leading to famine. Like most cataclysmic events, it was both bad and good in ways that were difficult to predict at the outset. The impact of AI on software engineering will likely be the same.
+Tenth, as a general rule, people are always wrong when they predict the outcome of times of great change. No matter how convincing the arguments sound, it's worth remembering that almost everyone who has tried this in the past has gotten it wrong, so there's a good chance you're getting it wrong too. At the dawn of the Industrial Revolution, people predicted permanent mass unemployment and an explosion in human population leading to famine. Like most cataclysmic events, it was both bad and good in ways that were difficult to predict at the outset. The impact of AI on software engineering will likely be the same.
 
 [^1]: Of course, this relies on human-AI partnerships still being more powerful than AI working by itself.
 
